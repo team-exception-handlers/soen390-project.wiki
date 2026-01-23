@@ -6,7 +6,7 @@ The Campus Guide mobile application for Concordia University, aims to help users
 ## **2. Requirements**
 
 ## **3. Release Planning**
-###Sprint 1 Summary
+### Sprint 1 Summary
 This sprint’s primary focus was on getting the project started by researching different technologies and initializing the project for use in the coming weeks. We began by setting up the GitHub repository, workflow scripts, and the wiki. We then took time to research the different personas who would use the app (such as students and teachers), decide which tasks would be tackled in the next sprint, and design possible app mockups for Sprint 2.
 
 One challenge we faced was deciding whether the app should require users to create accounts or allow them to remain fully anonymous. Ultimately, we decided that the app would operate in guest mode by default, while still giving users the option to create an account to save their settings and import class schedules if desired.
