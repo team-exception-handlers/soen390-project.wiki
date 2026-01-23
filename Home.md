@@ -6,6 +6,12 @@ The Campus Guide mobile application for Concordia University, aims to help users
 ## **2. Requirements**
 
 ## **3. Release Planning**
+###Sprint 1 Summary
+This sprint’s primary focus was on getting the project started by researching different technologies and initializing the project for use in the coming weeks. We began by setting up the GitHub repository, workflow scripts, and the wiki. We then took time to research the different personas who would use the app (such as students and teachers), decide which tasks would be tackled in the next sprint, and design possible app mockups for Sprint 2.
+
+One challenge we faced was deciding whether the app should require users to create accounts or allow them to remain fully anonymous. Ultimately, we decided that the app would operate in guest mode by default, while still giving users the option to create an account to save their settings and import class schedules if desired.
+
+We also spent time designing domain models and component diagrams to determine the most suitable architecture for the project, and also explored different frameworks and technologies that could support the development of our mobile application. Another challenge arose here, as some group members preferred using a game engine such as Unity or Unreal Engine to render the 3D components of the app, while others advocated for more traditional technologies like React Native or Flutter. In the end, the team reached a compromise and agreed on using React Native alongside the three.js renderer. This combination provides the stable and low-risk structure of React Native, while three.js enables visually engaging 3D navigation of Concordia’s different floors.
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
