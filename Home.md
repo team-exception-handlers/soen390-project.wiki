@@ -16,7 +16,12 @@ We also spent time designing domain models and component diagrams to determine t
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 ### 4.2 - Domain Model
+This is the domain Model for sprint 1
+<img width="588" height="672" alt="image" src="https://github.com/user-attachments/assets/d5aec3a8-2500-40c6-99b9-781b19708df6" />
+
 ### 4.3 - Component Diagram
+<img width="693" height="584" alt="image" src="https://github.com/user-attachments/assets/48cb95dc-ef44-440d-a698-5acc488e40f0" />
+
 ### 4.4 - ER Diagram
 ### 4.5 - Class Diagram
 ### 4.6 - Design Patterns
