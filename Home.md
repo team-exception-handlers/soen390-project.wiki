@@ -18,23 +18,23 @@ We also spent time designing domain models and component diagrams to determine t
 In retrospect, for the future sprints, we’ve agreed to:
 <br>
 Keep Doing:<br>
-* Weekly meetings planning what we’ll all be working on in the coming week
-* Giving each other daily progress updates on Discord
+- Weekly meetings planning what we’ll all be working on in the coming week
+- Giving each other daily progress updates on Discord
 <br>
 Start Doing:<br>
-* Professional code reviews with constructive, insightful comments
-* High-quality mockups on Figma
+- Professional code reviews with constructive, insightful comments
+- High-quality mockups on Figma
 <br>
 Stop Doing<br>
-* Splitting small tasks into smaller ones
-* Low-quality Figma mock-ups
+- Splitting small tasks into smaller ones
+- Low-quality Figma mock-ups
 <br>
 Do more Of<br>
-* Reviewing the work accomplished together
-* Keeping each other in the loop.
+- Reviewing the work accomplished together
+- Keeping each other in the loop.
 <br>
 Do less Of<br>
-* Google slides for the UI
+- Google slides for the UI
 
 
 ## **4. Architecture**
