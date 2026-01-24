@@ -26,6 +26,9 @@ We also spent time designing domain models and component diagrams to determine t
 ### 4.5 - Class Diagram
 ### 4.6 - Design Patterns
 ### 4.7 - External Libraries
+- [Lucide](https://lucide.dev/icons) for UI elements such as icons. Well documented and easy to use with React.
+- [Google Maps API](https://developers.google.com/maps) or [Leaflet](https://leafletjs.com/) for the outdoor map. Leaflet is easier to setup and some team members already have experience working with it while Google Maps is more complex to setup and requires the use of tokens but offers richer context and 3D views of buildings. Decision will be made once we start working on the outdoor campus map related tasks.
+- Google Calendar API will need to be used in later sprints when it comes to fetching classes from the user's calendar. We are still unsure about other alternatives. This section will be updated once we pick up progress on the calendar related tasks.
 
 ## **5. User Interface (UI) Design**
 ### 5.1 - Personas
