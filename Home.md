@@ -33,6 +33,125 @@ We also spent time designing domain models and component diagrams to determine t
 
 ## **5. User Interface (UI) Design**
 ### 5.1 - Personas
+
+This section outlines the primary user personas identified for the campus navigation app. Each persona represents a distinct user group with specific goals, challenges, and accessibility considerations. 
+
+### Persona 1: Sophie the Student
+
+**Age:** 18  
+**Occupation:** Undergraduate Student  
+**Location:** Montreal, Canada  
+
+Sophie is a first-year international undergraduate student at Concordia University who attends classes on both the Loyola and Sir George William (SGW) campuses. As a new university student, she relies heavily on her mobile phone to manage her schedule, navigate between buildings, and locate campus services. Because she frequently moves between campuses and buildings, efficient and reliable navigation is critical to her daily routine.
+
+**Goals**
+- Arrive to class on time without getting lost  
+- Find buildings, classrooms, campus services, and points of interest  
+
+**Pain Points**
+- Difficulty understanding the campus map  
+- Challenges navigating indoors and between buildings  
+- Limited time between classes  
+
+**Typical System Tasks**
+- View current location on campus  
+- Generate directions to the next class based on schedule and current location  
+- Navigate outdoors between buildings  
+- View nearby points of interest (e.g., washrooms, elevators)
+
+---  
+
+### Persona 2: Dr. John Smith, the Professor
+
+**Age:** 75  
+**Occupation:** Professor  
+**Location:** Montreal, Canada  
+
+Dr. Smith is a part-time professor who teaches undergraduate courses and supervises graduate students. His daily activities require frequent movement between classrooms, offices, and laboratories across campus. While he is familiar with most campus buildings, indoor navigation presents challenges due to low vision, particularly when signage is small or lacks sufficient contrast.
+
+**Goals**
+- Arrive on time to lectures, meetings, and labs  
+- Quickly locate classrooms, labs, and offices  
+- Navigate indoor spaces efficiently using the shortest route  
+
+**Pain Points**
+- Poor indoor signage  
+- Difficulty locating specific rooms  
+- Limited time between scheduled activities  
+
+**Typical System Tasks**
+- View current location on campus  
+- Use indoor navigation to locate rooms and laboratories  
+- Navigate outdoors between buildings  
+- Identify efficient routes between consecutive activities  
+- Locate nearby facilities such as elevators or restrooms  
+
+**Accessibility Considerations**
+- High-contrast map and navigation modes  
+- Adjustable and larger text sizes  
+- Screen magnification support  
+- Speech-to-text for search and navigation input
+  
+---
+
+### Persona 3: Annie, the Visitor
+
+**Age:** 16  
+**Occupation:** High School Student  
+**Location:** New York, USA  
+
+Annie is a high school student visiting Concordia University to explore the campus and learn more about student life. As a first-time visitor, she is unfamiliar with both the SGW and Loyola campuses and requires clear, intuitive navigation to move confidently between buildings and facilities.
+
+**Goals**
+- Explore both campuses and understand their layouts  
+- Locate buildings, student services, and facilities  
+- Navigate without feeling lost  
+
+**Pain Points**
+- Anxiety about getting lost  
+- Unfamiliarity with campus buildings and layouts  
+- Difficulty navigating between campuses  
+
+**Typical System Tasks**
+- View current location on campus  
+- Access an overview of campus layouts  
+- Search for buildings, services, and points of interest  
+- Navigate outdoors and indoors as needed  
+
+**Accessibility Considerations**
+- Strong visual cues and icons instead of text-heavy explanations  
+
+---
+
+### Persona 4: Mark, the Administration Staff Member
+
+**Age:** 36  
+**Occupation:** Administrative Staff  
+**Location:** Montreal, Canada  
+
+Mark works at the Birks Student Service Center and frequently moves between service counters, offices, and meeting rooms. A recent hand injury has limited his dexterity, making precise or repetitive touch gestures uncomfortable. Although he is familiar with campus buildings, he benefits from efficient indoor navigation with minimal interaction.
+
+**Goals**
+- Move efficiently between offices and meeting rooms  
+- Arrive on time to meetings and appointments  
+- Navigate indoors using the shortest possible routes  
+
+**Pain Points**
+- Interfaces requiring precise or repetitive gestures  
+- Difficulty using apps with one hand  
+- Time pressure when navigating indoors  
+
+**Typical System Tasks**
+- View current location on campus  
+- Use indoor navigation to locate offices and meeting rooms  
+- Search for the shortest route to a destination  
+
+**Accessibility Considerations**
+- Speech-to-text for search  
+- Simplified navigation flows  
+- Larger touch targets to support one-handed use  
+
+
 ### 5.2 - Equity
 ### 5.3 - Mockups
 
