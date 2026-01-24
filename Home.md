@@ -14,6 +14,24 @@ One challenge we faced was deciding whether the app should require users to crea
 
 We also spent time designing domain models and component diagrams to determine the most suitable architecture for the project, and also explored different frameworks and technologies that could support the development of our mobile application. Another challenge arose here, as some group members preferred using a game engine such as Unity or Unreal Engine to render the 3D components of the app, while others advocated for more traditional technologies like React Native or Flutter. In the end, the team reached a compromise and agreed on using React Native alongside the three.js renderer. This combination provides the stable and low-risk structure of React Native, while three.js enables visually engaging 3D navigation of Concordia’s different floors.
 
+### Sprint 1 Retrospect
+In retrospect, for the future sprints, we’ve agreed to
+Keep Doing:
+* Weekly meetings planning what we’ll all be working on in the coming week
+* Giving each other daily progress updates on Discord
+Start Doing:
+* Professional code reviews with constructive, insightful comments
+* High-quality mockups on Figma
+Stop Doing
+* Splitting small tasks into smaller ones
+* Low-quality Figma mock-ups
+Do more Of
+* Reviewing the work accomplished together
+* Keeping each other in the loop.
+Do less Of
+* Google slides for the UI
+
+
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 ### 4.2 - Domain Model
