@@ -16,19 +16,19 @@ We also spent time designing domain models and component diagrams to determine t
 
 ### Sprint 1 Retrospect
 In retrospect, for the future sprints, we’ve agreed to
-Keep Doing:
+<br>Keep Doing:<br>
 * Weekly meetings planning what we’ll all be working on in the coming week
 * Giving each other daily progress updates on Discord
-Start Doing:
+<br>Start Doing:<br>
 * Professional code reviews with constructive, insightful comments
 * High-quality mockups on Figma
-Stop Doing
+<br>Stop Doing<br>
 * Splitting small tasks into smaller ones
 * Low-quality Figma mock-ups
-Do more Of
+<br>Do more Of<br>
 * Reviewing the work accomplished together
 * Keeping each other in the loop.
-Do less Of
+<br>Do less Of<br>
 * Google slides for the UI
 
 
