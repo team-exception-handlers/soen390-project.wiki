@@ -28,10 +28,71 @@ We also spent time designing domain models and component diagrams to determine t
 ### 4.5 - Class Diagram
 ### 4.6 - Design Patterns
 ### 4.7 - External Libraries
-- [Lucide](https://lucide.dev/icons) for UI elements such as icons. Well documented and easy to use with React.
-- [Three.js](https://threejs.org) for 3D rendering of the campus buildings and floors. Chosen as the right compromise between no 3D rendering at all and using a complete game engine (Unity or Unreal Engine) which would have been time consuming.
-- [Google Maps API](https://developers.google.com/maps) or [Leaflet](https://leafletjs.com/) for the outdoor map. Leaflet is easier to setup and some team members already have experience working with it while Google Maps is more complex to setup and requires the use of tokens but offers richer context and 3D views of buildings. Decision will be made once we start working on the outdoor campus map related tasks.
-- Google Calendar API will need to be used in later sprints when it comes to fetching classes from the user's calendar. We are still unsure about other alternatives. This section will be updated once we pick up progress on the calendar related tasks.
+- **[Lucide](https://lucide.dev/icons)** for UI elements such as icons.
+
+  **Pros:**
+  - Well documented and easy to use with React.
+  - Very lightweight and free to use.
+  - Provides a clean, consistent style aligned with modern UI design.
+
+  **Cons:**
+  - Limited to icons only; does not provide higher-level UI components such as dashboards or tables.
+
+  **Rationale:**
+  Lucide was chosen because it provides a simple and efficient icon solution for the user interface without introducing heavy dependencies.
+
+- **[Three.js](https://threejs.org)** for 3D rendering of the campus buildings and floors. 
+
+  **Pros:**
+  - Flexible JavaScript library for rendering 3D models in the browser.
+  - Integrates easily with modern technologies like React.
+  - A lot lighter and less resource consuming than game engines like Unity.
+ 
+  **Cons:**
+  - Steeper learning curve than sticking to a traditional 2D app.
+  - Requires a manual implementation of scene features like lighting and physics.
+  - Performance could be heavy on mobile devices
+
+  **Rationale:** 
+  Three.js was chosen as the right compromise between no 3D rendering at all and using a complete game engine (Unity or Unreal Engine) which would have been time consuming.
+
+- **[Google Maps API](https://developers.google.com/maps) or [Leaflet](https://leafletjs.com/)** for the outdoor map. 
+
+  **Leaflet Pros:**
+  - Open source and free to use.
+  - Lightweight and quick to set up.
+  - Some team members have prior experience working with Leaflet.
+ 
+  **Leaflet Cons:**
+  - Limited amount of built in features compared to Google Maps API.
+  - Doesn't include 3D view of buildings
+  - Any advanced features might require some plugins.
+
+  **Google Maps API Pros:**
+  - Many more built in features compared to Leaflet.
+  - Includes 3D view of buildings.
+  - Has a lot of documentation and long-term support.
+ 
+  **Google Maps API Cons:**
+  - Requires API keys and tokens.
+  - More complex to setup/configure than Leaflet.
+
+  **Rationale:** 
+  Leaflet is easier to setup and some team members already have experience working with it while Google Maps is more complex to setup and requires the use of tokens but offers richer context and 3D views of buildings. Decision will be made once we start working on the outdoor campus map related tasks.
+
+- **Google Calendar API** for fetching classes from the user's calendar
+
+
+  **Pros:**
+  - Allows for easy integration with the user's existing calendar.
+  - Well documented and used very frequently
+ 
+  **Cons:**
+  - Requires authentication from the user, which increases the difficulty of implementation
+  - It is dependent on a third-party service.
+
+  **Rationale:** 
+  It  will need to be used in later sprints when it comes to fetching classes from the user's calendar. We are still unsure about other alternatives. This section will be updated once we pick up progress on the calendar related tasks.
 
 ## **5. User Interface (UI) Design**
 ### 5.1 - Personas
