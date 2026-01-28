@@ -19,7 +19,7 @@ We also spent time designing domain models and component diagrams to determine t
 ### 4.1 - Overview of the Architecture
 ### 4.2 - Domain Model
 - This is the domain Model for sprint 1 
-<img width="588" height="672" alt="image" src="https://github.com/user-attachments/assets/d5aec3a8-2500-40c6-99b9-781b19708df6" />
+<img width="1178" height="756" alt="soen390_domain_model" src="https://github.com/user-attachments/assets/4b23fd19-3fbe-4c80-b925-8c43af1818c9" />
 
 ### 4.3 - Component Diagram
 <img width="693" height="584" alt="image" src="https://github.com/user-attachments/assets/48cb95dc-ef44-440d-a698-5acc488e40f0" />
