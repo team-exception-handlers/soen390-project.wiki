@@ -14,9 +14,9 @@ One challenge we faced was deciding whether the app should require users to crea
 
 We also spent time designing domain models and component diagrams to determine the most suitable architecture for the project, and also explored different frameworks and technologies that could support the development of our mobile application. Another challenge arose here, as some group members preferred using a game engine such as Unity or Unreal Engine to render the 3D components of the app, while others advocated for more traditional technologies like React Native or Flutter. In the end, the team reached a compromise and agreed on using React Native alongside the three.js renderer. This combination provides the stable and low-risk structure of React Native, while three.js enables visually engaging 3D navigation of Concordia’s different floors.
 
-<img width="640" height="480" alt="Burndown_Chart_Sprint_1" src="https://github.com/user-attachments/assets/0a74654b-c0c1-48f1-9f0a-97df71ab4f35" />
+<img width="640" height="480" alt="Burndown_Chart_Sprint_1" src="https://github.com/user-attachments/assets/0a74654b-c0c1-48f1-9f0a-97df71ab4f35" />\
 
-**Retrospective: **https://github.com/team-exception-handlers/soen390-project/discussions/324
+**Retrospective:** https://github.com/team-exception-handlers/soen390-project/discussions/324
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
