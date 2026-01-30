@@ -240,3 +240,11 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 ## **9. Refactoring Report**
 
 ## **10. Quality Measurements**
+
+### SonarQube Summary
+<img width="693" height="300" alt="image" src="https://github.com/user-attachments/assets/1b220f18-008e-46ec-8ae4-9b3e1b08b054" />
+
+Multiple of these issues are addressed in this PR: 
+
+
+
