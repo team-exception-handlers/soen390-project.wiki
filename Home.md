@@ -222,7 +222,7 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 ## **6. Testing Plan and Report**
 ### 6.1 - Unit Testing
 
-For this project, our team selected jest as the framework to use for unit testing.
+For this project, our team selected Jest as the framework to use for unit testing. Alongside Jest, we are using babel as Jest was made for JavaScript. The relevant units to test are the various utils files, the app files and the reusable components found under components. Notable code files that will not be unit tested include all files under constants.
 
 ### 6.2 - Test code coverage
 
