@@ -221,7 +221,14 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 
 ## **6. Testing Plan and Report**
 ### 6.1 - Unit Testing
+
+For this project, our team selected jest as the framework to use for unit testing.
+
 ### 6.2 - Test code coverage
+
+The following is a screenshot of the code coverage report that is produced every time our tests run:
+<img width="661" height="104" alt="image" src="https://github.com/user-attachments/assets/27a0a961-b430-4c30-8680-6e29c2180ad0" />
+
 ### 6.3 - Acceptance Testing
 ### 6.4 - System/End-2-End Tests
 ### 6.5 - Usability Testing
