@@ -16,6 +16,19 @@ We also spent time designing domain models and component diagrams to determine t
 
 **Retrospective:** https://github.com/team-exception-handlers/soen390-project/discussions/324
 
+
+
+### Sprint 2 Summary
+
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| US-1.1   | 5           | DONE   |
+| US-1.2   | 9           | DONE   |
+| US-1.3   | 5           | DONE   |
+| US-1.4   | 9           | DONE   |
+| US-1.5   | 8           | DONE   |
+
+
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 ### 4.2 - Domain Model
