@@ -251,5 +251,5 @@ The following is a screenshot of the code coverage report that is produced every
 
 Multiple of these issues are addressed in this PR: [pull-request-328](https://github.com/team-exception-handlers/soen390-project/pull/328)
 
-
+## **11. Professional Ethics and Accountability**
 
