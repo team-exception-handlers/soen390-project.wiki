@@ -256,6 +256,18 @@ The following is a screenshot of the code coverage report that is produced every
 ## **8. Code Review Report**
 
 ## **9. Refactoring Report**
+| Refactoring Type | Commit | Reason |
+|-----------------|--------|--------|
+| **Extract Class** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/c007a7e6e140e3f5275dd225b628409333d6db67#diff-ea7f70dea9b63c4fcf80ad308f46fc316bfd05e41531a2a44dd56e1ea215a637R6-R22) | SonarQube flagged components that were nested. React components shouldn’t be nested since their state will be lost on every re-render of the parent component. |
+| **Extract Variable** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/caba4fd4d252b13c828b0c7123280f0d3a53823b#diff-0dea5d0a6b8ccb419c337e686abbe0e1f10d621730040c98e66756e5a242be5fR12-R18) | SonarQube flagged nested ternary operations. They are hard to read, so extracting them into a function makes the code easier to understand. |
+| **Remove Commented Code** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/f630e991b26f0649b861616dd3baf63f18fc91ef) | SonarQube flagged commented-out code because it adds clutter, makes the code harder to maintain, and becomes outdated since it never runs. |
+| **Handle Exception Properly (Silent Catch Block)** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/9a78ca2b8c83595a19846ae337d44944dc2080e8) | SonarQube flagged the silent catch block because it could mask potential errors. |
+| **Removal of Unused Assignment** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/1809c1bbcb3bb27b6862ba7a02eb4528198dba37) | SonarQube flagged a redundant assignment because the variable was never used, adding unnecessary code. |
+| **Extract Variable** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/be4dc535cbd21f604ae18c8e53bcede1a3871a76) | SonarQube flagged nested ternary operations because they are hard to read and make the logic harder to understand. |
+| **Consolidate Conditional Expression** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/f08759357c4fdb984a899410b0177e1628a51061) | SonarQube flagged negated conditions in if-else statements because they make the code harder to understand when reading it. |
+| **Extract Variable** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/a2ceba8cf7b95e11f999462907c9bb8e7439d234) | SonarQube flagged repeated conditional expressions because they duplicate logic and reduce readability. |
+| **Change Function Declaration** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/f844dca17213e626e518134c3703fd992f7a75ee#diff-78378f76dec70375232e4c380b9d40a9fbd89143b428c904ec26f16f3e1f37d3L29-R29) | SonarQube flagged React props because they were not read-only. Props should be immutable to prevent child components from modifying parent data. |
+| **Consolidate Conditional Expression** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/8f10689d1c4d3c32d528583fae58728a82961ab5#diff-78378f76dec70375232e4c380b9d40a9fbd89143b428c904ec26f16f3e1f37d3L41-R41) | SonarQube flagged negated conditions in if-else statements because they make the code harder to understand when reading it. |
 
 ## **10. Quality Measurements**
 
