@@ -27,6 +27,7 @@ We also spent time designing domain models and component diagrams to determine t
 | US-1.3   | 5           | DONE   |
 | US-1.4   | 9           | DONE   |
 | US-1.5   | 8           | DONE   |
+| **Total**| **36**      | **36** |      |
 
 
 ## **4. Architecture**
