@@ -276,7 +276,7 @@ The following is a screenshot of the code coverage report that is produced every
 
 
 ### SonarQube Summary
-<img width="693" height="300" alt="image" src="https://github.com/user-attachments/assets/1b220f18-008e-46ec-8ae4-9b3e1b08b054" />
+<img width="1103" height="493" alt="image" src="https://github.com/user-attachments/assets/75c107f6-fe03-4900-9473-0564dae51637" />
 
 Multiple of these issues are addressed in this PR: [pull-request-328](https://github.com/team-exception-handlers/soen390-project/pull/328)
 
