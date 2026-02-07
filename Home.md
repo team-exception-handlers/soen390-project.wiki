@@ -269,6 +269,21 @@ The following is a screenshot of the code coverage report that is produced every
 
 ### 6.3 - Acceptance Testing
 ### 6.4 - System/End-2-End Tests
+End-2-End testing was done using Maestro to verify that the application functions correctly from the user’s perspective by simulating real user interactions across the application.
+
+### US-1.1: [Support both SGW and Loyola campus maps](https://github.com/team-exception-handlers/soen390-project/issues/6)  
+<img width="477" height="238" alt="Screenshot 2026-02-06 at 7 03 00 PM" src="https://github.com/user-attachments/assets/c16d2d30-0cdb-4f5a-abd3-d0cabd26777c" /> ![US1 1](https://github.com/user-attachments/assets/0db05577-5e35-434c-a72e-6dd4e57905b2)
+
+
+### US-1.4: [Show the building I am currently located](https://github.com/team-exception-handlers/soen390-project/issues/9)
+<img width="405" height="135" alt="Screenshot 2026-02-06 at 7 47 20 PM" src="https://github.com/user-attachments/assets/fbb3a432-dca2-484e-ae32-eef55a418a56" /> ![US1 4](https://github.com/user-attachments/assets/f5d0efda-00c3-4a85-9983-f45b8a0520a2)
+
+### US-1.5: [Show additional information for each building (pop-up information)](https://github.com/team-exception-handlers/soen390-project/issues/10) 
+<img width="526" height="203" alt="Screenshot 2026-02-06 at 7 50 40 PM" src="https://github.com/user-attachments/assets/f6d628f0-c5be-424a-bc42-a3dc062b0f3a" /> ![US1 5a](https://github.com/user-attachments/assets/1b2b4b3f-2e43-4b94-aae2-436974daa92a)
+
+### US-1.5: With Campus Toggling
+<img width="620" height="335" alt="Screenshot 2026-02-06 at 7 55 38 PM" src="https://github.com/user-attachments/assets/458fa6bd-58d8-47be-83b0-7bb2ef7f231a" /> ![US1 5b](https://github.com/user-attachments/assets/fadb4bcb-8e91-47a4-b36f-705dc80d1fac)
+
 ### 6.5 - Usability Testing
 #### 6.5.1 - Metrics
 #### 6.5.2 - Tools
