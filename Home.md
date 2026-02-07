@@ -51,6 +51,16 @@ Overall, the sprint successfully delivered the key user-facing features for EPIC
 ### 4.4 - ER Diagram
 ### 4.5 - Class Diagram
 ### 4.6 - Design Patterns
+#### Command
+The Command design pattern allows a function to be encapsulated within an object and executed later, without the object needing to know the inner workings of the function. This project utilizes the Command design pattern through the use of event handlers. Functions are encapsulated within event handlers, such as the onPress prop of a component, and the component can then call that function when needed. For example, within AppHeader.tsx, we have:
+        <CampusButton
+          label="SGW"
+          active={campus === "SGW"}
+          onPress={() => onCampusChange("SGW")}
+        />
+CampusButton is a component that receives an onPress handler which stores the onCampusChange function, without needing to know the inner workings of that function.
+For this project, the Command design pattern allows a clean separation between the UI elements and the business logic of the application, as it allows the behaviour of components such as CampusButton to be changed without changing how they are displayed. Additionally, if several actions need to be taken when an event such as onPress occurs, multiple functions can be called within the handler without needing to modify the component’s logic.
+
 ### 4.7 - External Libraries
 - **[Lucide](https://lucide.dev/icons)** for UI elements such as icons.
 
