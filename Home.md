@@ -41,15 +41,18 @@ Overall, the sprint successfully delivered the key user-facing features for EPIC
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
-### 4.2 - Domain Model
-- This is the domain Model for sprint 1 
+### 4.2 - Domain Model 
 <img width="1178" height="756" alt="soen390_domain_model" src="https://github.com/user-attachments/assets/4b23fd19-3fbe-4c80-b925-8c43af1818c9" />
 
 ### 4.3 - Component Diagram
 <img width="693" height="584" alt="image" src="https://github.com/user-attachments/assets/48cb95dc-ef44-440d-a698-5acc488e40f0" />
 
 ### 4.4 - ER Diagram
+Current architecture doesn't require a database and as such an ER diagram is not needed. May get updated in the future with extra requirements.
+
 ### 4.5 - Class Diagram
+Current architecture doesn't use any traditional classes. Implementation of building data is done through TypeScript type aliases instead.
+
 ### 4.6 - Design Patterns
 #### Command
 The Command design pattern allows a function to be encapsulated within an object and executed later, without the object needing to know the inner workings of the function. This project utilizes the Command design pattern through the use of event handlers. Functions are encapsulated within event handlers, such as the onPress prop of a component, and the component can then call that function when needed. For example, within AppHeader.tsx, we have:
