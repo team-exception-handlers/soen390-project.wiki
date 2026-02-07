@@ -271,6 +271,9 @@ The following is a screenshot of the code coverage report that is produced every
 | **Consolidate Conditional Expression** | [Commit](https://github.com/team-exception-handlers/soen390-project/commit/8f10689d1c4d3c32d528583fae58728a82961ab5#diff-78378f76dec70375232e4c380b9d40a9fbd89143b428c904ec26f16f3e1f37d3L41-R41) | SonarQube flagged negated conditions in if-else statements because they make the code harder to understand when reading it. |
 
 ## **10. Quality Measurements**
+<img width="350" height="761" alt="image" src="https://github.com/user-attachments/assets/2b631894-9767-46c3-8a7e-77b6bec96818" />
+<img width="358" height="839" alt="image" src="https://github.com/user-attachments/assets/eddc1dd1-6ef8-4000-ac38-d1cff5167c1e" />
+
 
 ### SonarQube Summary
 <img width="693" height="300" alt="image" src="https://github.com/user-attachments/assets/1b220f18-008e-46ec-8ae4-9b3e1b08b054" />
