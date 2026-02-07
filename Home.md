@@ -19,11 +19,11 @@ We also spent time designing domain models and component diagrams to determine t
 
 
 ### Sprint 2 Summary
-This sprint focused on implementing the core features of the interactive campus map, including campus switching, building visualization, and building information display. The main objective was to allow users to view both SGW and Loyola campus maps, track user location, interact with buildings, and access relevant building information.
+This sprint focused on implementing the core features of the interactive campus map, including campus switching and displaying building visualization and information. The main objectives were to allow users to view both SGW and Loyola campus maps, track their location, interact with buildings, and access relevant building information.
 
 Features were implemented through pull requests, with team members reviewing code and providing feedback. Unit tests were written, and some time was spent exploring automated system and UI testing. Additionally, an end-to-end test was also implemented for one completed user story (https://github.com/team-exception-handlers/soen390-project/pull/346).
 
-Several challenges were encountered during the sprint. Rendering building shapes for different campuses required extra data preparation and styling, and location tracking was also challenging due to permission handling and inconsistent accuracy. Additionally, maintaining consistent behavior between iOS and Android required extra testing and small platform-specific adjustments.
+Several challenges were encountered during the sprint. Rendering building shapes for different campuses required extra data preparation and styling, and location tracking was also challenging due to permission handling and inconsistent accuracy. Additionally, maintaining consistent behaviour between iOS and Android required extra testing and small platform-specific adjustments.
 
 No user stories were removed from the planned coverage, and it was ensured that the main user-facing functionality remained stable and functional. 
 Overall, the sprint successfully delivered the key user-facing features for EPIC 01, allowing users to navigate both campuses, interact with buildings, and view building-specific information. 
