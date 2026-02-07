@@ -262,6 +262,12 @@ The following is a screenshot of the code coverage report that is produced every
 #### 6.5.5 - Analysis and actions
 
 ## **7. Defect Tracking Report**
+Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/333
+
+Bug 2: https://github.com/team-exception-handlers/soen390-project/issues/333
+
+Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
+
 
 ## **8. Code Review Report**
 
