@@ -256,6 +256,13 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 
 ### 5.2 - Equity
 ### 5.3 - Mockups
+<img width="428" height="397" alt="Screenshot 2026-02-07 230522" src="https://github.com/user-attachments/assets/c484d26a-0d6b-4653-9fec-8bd0dcc5633c" />
+<img width="428" height="395" alt="Screenshot 2026-02-07 230647" src="https://github.com/user-attachments/assets/fce74f16-ad2b-4c12-8b78-334e41a08a76" />
+<img width="380" height="416" alt="Screenshot 2026-02-07 230725" src="https://github.com/user-attachments/assets/2184d0a6-2c34-4ed6-bdbe-3ba97eddc62d" />
+<img width="398" height="407" alt="Screenshot 2026-02-07 230758" src="https://github.com/user-attachments/assets/bebe3d93-607c-4cae-aa1a-d894c7d72e23" />
+<img width="378" height="399" alt="Screenshot 2026-02-07 230823" src="https://github.com/user-attachments/assets/4daad073-4c33-4e97-98b1-189c8ae661f6" />
+
+
 
 ## **6. Testing Plan and Report**
 ### 6.1 - Unit Testing
