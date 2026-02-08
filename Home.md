@@ -256,15 +256,78 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 
 ### 5.2 - Equity
 ### 5.3 - Mockups
-<img width="428" height="397" alt="Screenshot 2026-02-07 230522" src="https://github.com/user-attachments/assets/c484d26a-0d6b-4653-9fec-8bd0dcc5633c" />
-<img width="428" height="395" alt="Screenshot 2026-02-07 230647" src="https://github.com/user-attachments/assets/fce74f16-ad2b-4c12-8b78-334e41a08a76" />
-<img width="380" height="416" alt="Screenshot 2026-02-07 230725" src="https://github.com/user-attachments/assets/2184d0a6-2c34-4ed6-bdbe-3ba97eddc62d" />
-<img width="398" height="407" alt="Screenshot 2026-02-07 230758" src="https://github.com/user-attachments/assets/bebe3d93-607c-4cae-aa1a-d894c7d72e23" />
-<img width="378" height="399" alt="Screenshot 2026-02-07 230823" src="https://github.com/user-attachments/assets/4daad073-4c33-4e97-98b1-189c8ae661f6" />
+#### Screen 1: Default Map View
+Default Map View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="561" height="519" alt="Screenshot 2026-02-08 at 9 56 36 AM" src="https://github.com/user-attachments/assets/2677bd0f-5771-4d43-8e31-0d89d43a3ca0" />
 
+#### Screen 2: User Location View
+User Location View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="587" height="534" alt="Screenshot 2026-02-08 at 9 57 49 AM" src="https://github.com/user-attachments/assets/a6685ce5-a703-4017-ad7a-a7043290e27b" />
 
+#### Screen 3: Additional Building Information View
+Additional Building Information View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="416" height="541" alt="Screenshot 2026-02-08 at 9 59 08 AM" src="https://github.com/user-attachments/assets/f472da16-8e1f-401d-a2dc-40aa95897b39" />
+
+#### Screen 4: Building Directions View
+Additional Building Directions View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="549" height="531" alt="Screenshot 2026-02-08 at 9 59 41 AM" src="https://github.com/user-attachments/assets/85e803a6-a8d1-451a-8663-ae3a51553584" />
+
+#### Screen 5: Campus to Campus Directions Prompt View
+Campus to Campus Directions Prompt View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="455" height="515" alt="Screenshot 2026-02-08 at 10 02 16 AM" src="https://github.com/user-attachments/assets/3afd8f5b-d4e4-4586-ba5d-4bea5d454d8d" />
+
+#### Screen 6: Campus to Campus Directions View
+Campus to Campus Directions View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="530" height="529" alt="Screenshot 2026-02-08 at 10 00 42 AM" src="https://github.com/user-attachments/assets/1540764c-37ca-4f53-9cef-2a19f9cf9d6b" />
+
+#### Screen 7: Campus to Campus Walking Directions View
+Campus to Campus Walking Directions View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="471" height="581" alt="Screenshot 2026-02-08 at 10 07 49 AM" src="https://github.com/user-attachments/assets/9b0b4437-d4fc-420c-beef-77edcfa0aebf" />
+
+#### Screen 8: Campus to Campus Driving Directions View
+Campus to Campus Walking Driving View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="519" height="556" alt="Screenshot 2026-02-08 at 10 08 08 AM" src="https://github.com/user-attachments/assets/0e8988a6-a501-404e-9eed-058d307605de" />
+
+#### Screen 9: Campus to Campus Public Transport Directions View
+Campus to Campus Public Transport Directions View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="536" height="562" alt="Screenshot 2026-02-08 at 10 08 28 AM" src="https://github.com/user-attachments/assets/40f7b87d-710b-4dfc-8605-e5bc5d2b9175" />
+
+#### Screen 10: Campus to Campus Shuttle Directions View
+Campus to Campus Shuttle Directions View:
+<br> User Stories:
+<br> Personas: 
+<br>
+<img width="427" height="484" alt="Screenshot 2026-02-08 at 10 08 45 AM" src="https://github.com/user-attachments/assets/b31e3f8f-316b-4bca-832c-38d92f79b4de" />
 
 ## **6. Testing Plan and Report**
+
 ### 6.1 - Unit Testing
 
 For this project, our team selected Jest as the framework to use for unit testing. Alongside Jest, we are using babel as Jest was made for JavaScript. The relevant units to test are the various utils files, the app files and the reusable components found under components. Notable code files that will not be unit tested include all files under constants.
