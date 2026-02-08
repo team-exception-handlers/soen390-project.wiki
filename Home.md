@@ -416,7 +416,7 @@ Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
 ### SonarQube Summary
 <img width="1159" height="825" alt="image" src="https://github.com/user-attachments/assets/75c74584-201a-43a6-933c-3af65ee5e823" />
 
-Multiple of these issues are addressed in this PR: [pull-request-328](https://github.com/team-exception-handlers/soen390-project/pull/328)
+
 
 ## **11. Professional Ethics and Accountability**
 
