@@ -392,12 +392,29 @@ Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
 | **Change Function Declaration** | [commit](https://github.com/team-exception-handlers/soen390-project/commit/e1ad33075e63c3cc0790c2d188a2dc8290dad377#diff-f1376aabc191da604c7467683d96ee39e243cbc17a4a4caaa41d43f1979a1ebdR50-R51) | SonarQube flagged deprecated APIs. Replacing them ensures future compatibility. |
 
 ## **10. Quality Measurements**
-<img width="350" height="761" alt="image" src="https://github.com/user-attachments/assets/2b631894-9767-46c3-8a7e-77b6bec96818" />
-<img width="358" height="839" alt="image" src="https://github.com/user-attachments/assets/eddc1dd1-6ef8-4000-ac38-d1cff5167c1e" />
+| <img src="https://github.com/user-attachments/assets/58fb1634-f4fa-41ac-8a4c-e26e09cfd3d4" width="220"/> | <img src="https://github.com/user-attachments/assets/a61b72dc-2ded-4854-8fa7-5d41d2b83c1f" width="220"/> | <img src="https://github.com/user-attachments/assets/3902adc4-36f1-4be5-bb7d-f353b360de90" width="220"/> |
+|---|---|---|
+| <img src="https://github.com/user-attachments/assets/f2dd3b82-f266-4ed4-89f8-5ad218f6c7e7" width="220"/> | <img src="https://github.com/user-attachments/assets/566f45b4-0d65-42fb-9f66-f2e3ca88eebc" width="220"/> | <img src="https://github.com/user-attachments/assets/87d06745-1580-4f56-927f-064c38eb381e" width="220"/> |
+
+### Measurement Charts
+
+| Description | Chart |
+|---|---|
+| Description | Chart |
+|---|---|
+| Size | <img src="https://github.com/user-attachments/assets/292904e1-6006-4c1e-9b16-2e3a5922c731" width="800"/> |
+| Duplication | <img src="https://github.com/user-attachments/assets/a1b20711-9c77-401b-a06b-f244501dce50" width="800"/> |
+| Complexity | <img src="https://github.com/user-attachments/assets/02d5f963-6da6-44fe-becf-5ff7c30c898c" width="800"/> |
+| Technical Debt | <img src="https://github.com/user-attachments/assets/2859ec1f-6f11-4d79-9823-79c3ece723b8" width="800"/> |
+| Security Vulnerabilities | <img src="https://github.com/user-attachments/assets/343b4abc-7e95-41ea-bb40-264ecef2b5d1" width="800"/> |
+| Code Convention Violations | <img src="https://github.com/user-attachments/assets/622a97b6-c796-4774-99a9-f82c481f467f" width="800"/> |
+
+
+
 
 
 ### SonarQube Summary
-<img width="1103" height="493" alt="image" src="https://github.com/user-attachments/assets/75c107f6-fe03-4900-9473-0564dae51637" />
+<img width="1159" height="825" alt="image" src="https://github.com/user-attachments/assets/75c74584-201a-43a6-933c-3af65ee5e823" />
 
 Multiple of these issues are addressed in this PR: [pull-request-328](https://github.com/team-exception-handlers/soen390-project/pull/328)
 
