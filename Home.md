@@ -38,6 +38,7 @@ Overall, the sprint successfully delivered the key user-facing features for EPIC
 | US-1.5   | 8           | DONE   |
 | **Total**| **36**      | **36** |      |
 
+<img width="640" height="508" alt="Sprint 2" src="https://github.com/user-attachments/assets/98c51e1e-b4c5-4395-9980-43022146a4c2" />
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
