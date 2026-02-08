@@ -257,71 +257,71 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 ### 5.2 - Equity
 ### 5.3 - Mockups
 #### Screen 1: Default Map View
-Default Map View:
-<br> User Stories:
+Default Map View: This view allows the user to toggle between campuses, search for locations on campus and view their profile.
+<br> User Stories: US-1.1, US-1.2, US-1.3.
 <br> Personas: 
 <br>
 <img width="561" height="519" alt="Screenshot 2026-02-08 at 9 56 36 AM" src="https://github.com/user-attachments/assets/2677bd0f-5771-4d43-8e31-0d89d43a3ca0" />
 
 #### Screen 2: User Location View
-User Location View:
-<br> User Stories:
+User Location View: This view allows the user to see where they are located on campus, and select a building for directions.
+<br> User Stories: US-1.1, US-1.2, US-1.3, US-1.4, US-2.1.
 <br> Personas: 
 <br>
 <img width="587" height="534" alt="Screenshot 2026-02-08 at 9 57 49 AM" src="https://github.com/user-attachments/assets/a6685ce5-a703-4017-ad7a-a7043290e27b" />
 
 #### Screen 3: Additional Building Information View
-Additional Building Information View:
-<br> User Stories:
+Additional Building Information View: This view allows the user to see additional information about the building they selected.
+<br> User Stories: US-1.5.
 <br> Personas: 
 <br>
 <img width="416" height="541" alt="Screenshot 2026-02-08 at 9 59 08 AM" src="https://github.com/user-attachments/assets/f472da16-8e1f-401d-a2dc-40aa95897b39" />
 
 #### Screen 4: Building Directions View
-Additional Building Directions View:
-<br> User Stories:
+Additional Building Directions View: This view allows the user to obtain directions for the building they want to reach.
+<br> User Stories: US-1.1, US-1.2, US-1.3, US-1.4, US-2.1, US-2.2, US-2.3.
 <br> Personas: 
 <br>
 <img width="549" height="531" alt="Screenshot 2026-02-08 at 9 59 41 AM" src="https://github.com/user-attachments/assets/85e803a6-a8d1-451a-8663-ae3a51553584" />
 
 #### Screen 5: Campus to Campus Directions Prompt View
-Campus to Campus Directions Prompt View:
-<br> User Stories:
+Campus to Campus Directions Prompt View: This view allows the user to be prompted for directions to the other campus when the other campus is selected. 
+<br> User Stories: US-1.1, US-1.3, US-2.4.
 <br> Personas: 
 <br>
 <img width="455" height="515" alt="Screenshot 2026-02-08 at 10 02 16 AM" src="https://github.com/user-attachments/assets/3afd8f5b-d4e4-4586-ba5d-4bea5d454d8d" />
 
 #### Screen 6: Campus to Campus Directions View
-Campus to Campus Directions View:
-<br> User Stories:
+Campus to Campus Directions View: This view allows the user to select their method of transportation to reach the other campus.
+<br> User Stories: US-2.3, US-2.4, US-2.5, US-2.6.
 <br> Personas: 
 <br>
 <img width="530" height="529" alt="Screenshot 2026-02-08 at 10 00 42 AM" src="https://github.com/user-attachments/assets/1540764c-37ca-4f53-9cef-2a19f9cf9d6b" />
 
 #### Screen 7: Campus to Campus Walking Directions View
-Campus to Campus Walking Directions View:
-<br> User Stories:
+Campus to Campus Walking Directions View: This view allows the user to obtain walking directions to the other campus.
+<br> User Stories: US-2.3, US-2.4, US-2.5.
 <br> Personas: 
 <br>
 <img width="471" height="581" alt="Screenshot 2026-02-08 at 10 07 49 AM" src="https://github.com/user-attachments/assets/9b0b4437-d4fc-420c-beef-77edcfa0aebf" />
 
 #### Screen 8: Campus to Campus Driving Directions View
-Campus to Campus Walking Driving View:
-<br> User Stories:
+Campus to Campus Walking Driving View: This view allows the user to obtain driving directions to the other campus.
+<br> User Stories: US-2.3, US-2.4, US-2.5.
 <br> Personas: 
 <br>
 <img width="519" height="556" alt="Screenshot 2026-02-08 at 10 08 08 AM" src="https://github.com/user-attachments/assets/0e8988a6-a501-404e-9eed-058d307605de" />
 
 #### Screen 9: Campus to Campus Public Transport Directions View
-Campus to Campus Public Transport Directions View:
-<br> User Stories:
+Campus to Campus Public Transport Directions View: This view allows the user to obtain public transport directions to the other campus.
+<br> User Stories: US-2.3, US-2.4, US-2.5.
 <br> Personas: 
 <br>
 <img width="536" height="562" alt="Screenshot 2026-02-08 at 10 08 28 AM" src="https://github.com/user-attachments/assets/40f7b87d-710b-4dfc-8605-e5bc5d2b9175" />
 
 #### Screen 10: Campus to Campus Shuttle Directions View
-Campus to Campus Shuttle Directions View:
-<br> User Stories:
+Campus to Campus Shuttle Directions View: This view allows the user to obtain shuttle directions to the other campus.
+<br> User Stories: US-2.3, US-2.4, US-2.5, US-2.6.
 <br> Personas: 
 <br>
 <img width="427" height="484" alt="Screenshot 2026-02-08 at 10 08 45 AM" src="https://github.com/user-attachments/assets/b31e3f8f-316b-4bca-832c-38d92f79b4de" />
