@@ -396,6 +396,37 @@ Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
 
 
 ## **8. Code Review Report**
+To guarantee code quality, accuracy, and conformity to project specifications, code reviews were carried out via GitHub Pull Requests. All feature implementations were submitted as pull requests and reviewed by one or more team members before being merged into the main branch. The review process was supported by automatic quality checks in addition to manual reviews.
+### Examining Procedure
+Pull requests were made for testing, refactoring, bug fixes, feature additions, and modifications to the CI settings.
+GitHub was used to appoint reviewers, and approvals were required before merging.
+When required, reviewers used discussion threads and inline comments to offer criticism.
+Feedback was addressed by the authors prior to final approval and merging.
+### Examples of  reviewed Pull Requests 
+###  PR #353: Cover up expected errors in unit tests
+Enhancing unit test reporting and stability was the main goal of this pull request.
+Before merging, it was reviewed and authorized by a team member.
+SonarQube Cloud and Codecov were among the automated inspections that were carried out.
+All updated and coverable lines were tested, according to Codecov.
+No new issues or security hotspots were found during SonarQube Quality Gate.
+This PR shows how to validate changes using both manual approval and automated automation.
+### PR #346: Testing from E2E
+End-to-end (E2E) tests utilizing Maestro were introduced in this pull request for a number of user stories related to campus maps, the user's current location, and building details.
+Several reviewers gave feedback and took part in the review process.
+Discuss the test coverage findings that SonarQube and Codecov reported.
+Reviewers addressed whether an exception to the SonarQube quality gate was appropriate after determining that E2E tests do not directly improve unit test coverage numbers.
+The group decided that an exception was appropriate in this instance due to the type of files involved and the importance of E2E testing.
+Bug reports were created to address any other UI-related problems found during testing.
+This PR highlights collaborative decision-making and thoughtful evaluation of automated quality metrics during the review process.
+### Automated Review Support 
+Codecov was used to identify uncovered lines and report code coverage on new changes.
+SonarQube Cloud was utilized to identify security hotspots, duplication, and problems with code quality.
+In order to inform merge decisions, both automated reports and manual feedback were examined.
+
+
+### Summary
+
+The group used an organized code review process that combined automated quality checks with peer reviews. Examine the discussions that centered on maintainability, test coverage, and code correctness to make sure that modifications were thoroughly considered before being incorporated into the main branch.
 
 ## **9. Refactoring Report**
 | Refactoring Type | Commit | Reason |
