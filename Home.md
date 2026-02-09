@@ -42,6 +42,8 @@ Overall, the sprint successfully delivered the key user-facing features for EPIC
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
+The application is being developed with microservices as the target architecture, as it provides strong flexibility when planning for sprint backlogs. Each planned feature (calendar imports, indoor routes, campus to campus travel, and bonus functionalities) can be developed and deployed independently. As of Sprint 2, the implementation focuses on a static campus map, which serves as a base component for integrating these additional services in upcoming sprints.
+
 ### 4.2 - Domain Model 
 <img width="1178" height="756" alt="soen390_domain_model" src="https://github.com/user-attachments/assets/4b23fd19-3fbe-4c80-b925-8c43af1818c9" />
 
