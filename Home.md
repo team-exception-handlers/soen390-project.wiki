@@ -425,8 +425,6 @@ Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
 
 | Description | Chart |
 |---|---|
-| Description | Chart |
-|---|---|
 | Size | <img src="https://github.com/user-attachments/assets/292904e1-6006-4c1e-9b16-2e3a5922c731" width="800"/> |
 | Duplication | <img src="https://github.com/user-attachments/assets/a1b20711-9c77-401b-a06b-f244501dce50" width="800"/> |
 | Complexity | <img src="https://github.com/user-attachments/assets/02d5f963-6da6-44fe-becf-5ff7c30c898c" width="800"/> |
