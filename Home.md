@@ -52,7 +52,7 @@ Overall, the sprint successfully delivered the key user-facing features for EPIC
 Current architecture doesn't require a database and as such an ER diagram is not needed. May get updated in the future with extra requirements.
 
 ### 4.5 - Class Diagram
-Current architecture doesn't use any traditional classes. Implementation of building data is done through TypeScript type aliases instead.
+![class_diagram](https://github.com/user-attachments/assets/c2791987-0b52-423c-b727-9864f91b18de)
 
 ### 4.6 - Design Patterns
 #### Command
