@@ -256,6 +256,31 @@ Mark works at the Birks Student Service Center and frequently moves between serv
 
 
 ### 5.2 - Equity
+#### Illiterate & Low-Literacy Users
+
+Some users cannot rely on reading complex sentences due to limited literacy, language barriers, or cognitive difficulties. The following considerations help ensure the interface remains usable for them.
+- Use simple language  
+- Keep text short and direct   
+- Support text with icons, symbols, and visuals    
+
+
+#### Users with Hand Injuries
+
+Some users have limited motor control and reduced precision. The following considerations help ensure the interface remains usable for them.
+- Use large, well-spaced buttons and controls    
+- Allow sufficient time for interactions (no strict time limits)  
+- Provide undo or revert options  
+
+
+#### Users with Colour Vision Deficiency
+
+Some users cannot reliably distinguish certain colours, so information should not rely on colour alone.
+- Do not use colour as the only way to convey information
+- Provide contrast between text and background  
+- Use icons and labels alongside colour  
+- Avoid problematic colour combinations 
+
+
 ### 5.3 - Mockups
 #### Screen 1: Default Map View
 Default Map View: This view allows the user to toggle between campuses, search for locations on campus and view their profile.
