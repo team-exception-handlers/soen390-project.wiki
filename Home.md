@@ -477,4 +477,6 @@ The group used an organized code review process that combined automated quality 
 
 
 ## **11. Professional Ethics and Accountability**
+The campus navigation software has relatively low ethical risk, but several considerations were addressed during its design. Since the application includes indoor navigation and building layouts, access control is important to prevent misuse of sensitive information. To mitigate this risk, the system can be restricted to authenticated campus users and exclude sensitive areas from public visibility.
 
+Additionally, the software considers user privacy by minimizing the collection and storage of location data and clearly informing users about how navigation data is used. Accessibility is also a key ethical concern, and the application aims to support users with disabilities by providing accessible routes and readable interface design. Finally, maintaining accurate and up-to-date maps is essential to ensure user safety and trust.
