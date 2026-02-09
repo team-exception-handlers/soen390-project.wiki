@@ -473,7 +473,7 @@ The group used an organized code review process that combined automated quality 
 <img width="1163" height="728" alt="image" src="https://github.com/user-attachments/assets/1624f6a6-2345-49e0-abc0-361cdacc7dd5" />
 
 ### Codecov Summary
-<img width="1392" height="669" alt="image" src="https://github.com/user-attachments/assets/48bdfe7f-9104-41d8-ae4d-4282ce07eb48" />
+<img width="1361" height="680" alt="image" src="https://github.com/user-attachments/assets/55ef4586-3358-410a-88f0-bc4f8d933605" />
 
 
 ## **11. Professional Ethics and Accountability**
