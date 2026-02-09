@@ -470,6 +470,8 @@ The group used an organized code review process that combined automated quality 
 ### SonarQube Summary
 <img width="1159" height="825" alt="image" src="https://github.com/user-attachments/assets/75c74584-201a-43a6-933c-3af65ee5e823" />
 
+### Codecov Summary
+<img width="1392" height="669" alt="image" src="https://github.com/user-attachments/assets/48bdfe7f-9104-41d8-ae4d-4282ce07eb48" />
 
 
 ## **11. Professional Ethics and Accountability**
