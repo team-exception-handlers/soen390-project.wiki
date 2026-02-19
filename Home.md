@@ -383,8 +383,13 @@ End-2-End testing was done using Maestro to verify that the application function
 <img width="620" height="335" alt="Screenshot 2026-02-06 at 7 55 38 PM" src="https://github.com/user-attachments/assets/458fa6bd-58d8-47be-83b0-7bb2ef7f231a" /> ![US1 5b](https://github.com/user-attachments/assets/fadb4bcb-8e91-47a4-b36f-705dc80d1fac)
 
 ### 6.5 - Usability Testing
+
 #### 6.5.1 - Metrics
+
 #### 6.5.2 - Tools
+
+Our team first investigated Lyssna and Maze for usability testing. Both certain features on their free plans but not live screen recording on apps. A preliminary static test that we already created is available here:
+
 #### 6.5.3 - User group characteristics/Load characteristics
 #### 6.5.4 - Test results
 #### 6.5.5 - Analysis and actions
