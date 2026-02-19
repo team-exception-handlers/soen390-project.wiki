@@ -392,6 +392,10 @@ Our team first investigated Lyssna and Maze for usability testing. Both have cer
 
 #### 6.5.3 - User group characteristics/Load characteristics
 #### 6.5.4 - Test results
+
+An example of the results we got from our Lyssna ui test:
+<img width="766" height="597" alt="image" src="https://github.com/user-attachments/assets/3540a287-1c3c-4434-a332-ed1c95953917" />
+
 #### 6.5.5 - Analysis and actions
 
 ## **7. Defect Tracking Report**
