@@ -388,7 +388,7 @@ End-2-End testing was done using Maestro to verify that the application function
 
 #### 6.5.2 - Tools
 
-Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but neither includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: https://app.lyssna.com/do/ndfukgfcowgy/eiwyed
+Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but only Maze includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: https://app.lyssna.com/do/ndfukgfcowgy/eiwyed A preliminary live test made on Maze is here: https://t.maze.co/502834186
 
 #### 6.5.3 - User group characteristics/Load characteristics
 #### 6.5.4 - Test results
