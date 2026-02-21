@@ -53,6 +53,18 @@ We ran into a few challenges during the sprint. Integrating Transitous and makin
 Overall, the sprint was successful and delivered the main routing functionality. Users can now search for buildings, generate directions between campuses, and choose how they want to travel, which brings us much closer to a complete navigation experience.
 
 
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| US-2.1   |    6        | DONE   | 
+| US-2.2   |    7        | PUSHED TO SPRINT 3   | 
+| US-2.3   |    10       | DONE   | 
+| US-2.4   |    8        | DONE   |
+| US-2.5   |    6        | DONE   |
+| US-2.6   |    14        | DONE   |
+| **Total**| **51**      | **44** |
+
+
+
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 The application is being developed with microservices as the target architecture, as it provides strong flexibility when planning for sprint backlogs. Each planned feature (calendar imports, indoor routes, campus to campus travel, and bonus functionalities) can be developed and deployed independently. As of Sprint 2, the implementation focuses on a static campus map, which serves as a base component for integrating these additional services in upcoming sprints.
