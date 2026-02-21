@@ -94,6 +94,29 @@ The Command design pattern allows a function to be encapsulated within an object
 CampusButton is a component that receives an onPress handler which stores the onCampusChange function, without needing to know the inner workings of that function. <br>
 For this project, the Command design pattern allows a clean separation between the UI elements and the business logic of the application, as it allows the behaviour of components such as CampusButton to be changed without changing how they are displayed. Additionally, if several actions need to be taken when an event such as onPress occurs, multiple functions can be called within the handler without needing to modify the component’s logic.
 
+
+#### Strategy
+The Strategy design pattern allows different algorithms to be selected at runtime through a common interface, instead of hardcoding one implementation everywhere. We have implemented a Strategy like behavior in routing and travel mode handling. In 'osrmDirections.ts', the route profile changes which routing backend URL is used:
+```
+const OSRM_BASE_URLS: Record<RouteProfile, string> = {
+  walking: ".../routed-foot/route/v1",
+  cycling: ".../routed-bike/route/v1",
+  driving: ".../routed-car/route/v1",
+};
+```
+Then `buildOsrmRouteUrl(..., profile)` chooses the strategy based on routing profile.
+This is useful because routing logic can evolve (might add/remove transportation modes or even change API provider) without rewriting UI components. It keeps routing decisions modular and makes future changes easier.
+
+
+####Observer
+The Observer design pattern lets dependent parts in a system react automatically when changes happen. This can be done in React with state + effects. In `index.tsx`, we used `useEffect` to react to changes such as campus, destination, origin, or route mode to trigger side effects like location subscription updates or route fetching. For example, route loading runs when dependencies change:
+```
+useEffect(() => {
+  // route loading logic using the OSRM API
+}, [isDirectionsMode, destinationBuilding, actualOriginPoint, routeMode]);
+```
+This Observer like behavior is really important because map UI, location updates, and routing are event driven. It keeps the app responsive to user actions and live location changes without tightly coupling every component to every other component.
+
 ### 4.7 - External Libraries
 - **[Lucide](https://lucide.dev/icons)** for UI elements such as icons.
 
