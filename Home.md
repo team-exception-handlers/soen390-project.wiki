@@ -73,13 +73,13 @@ The application is being developed with microservices as the target architecture
 <img width="1178" height="756" alt="soen390_domain_model" src="https://github.com/user-attachments/assets/4b23fd19-3fbe-4c80-b925-8c43af1818c9" />
 
 ### 4.3 - Component Diagram
-<img width="693" height="584" alt="image" src="https://github.com/user-attachments/assets/48cb95dc-ef44-440d-a698-5acc488e40f0" />
+![compoennt_diagram](https://github.com/user-attachments/assets/424bef34-dade-483f-9b26-6b480e977f7b)
 
 ### 4.4 - ER Diagram
 Current architecture doesn't require a database and as such an ER diagram is not needed. May get updated in the future with extra requirements.
 
 ### 4.5 - Class Diagram
-![class_diagram](https://github.com/user-attachments/assets/c2791987-0b52-423c-b727-9864f91b18de)
+![class_diagram](https://github.com/user-attachments/assets/0494e78b-c829-41e3-9fc1-87b1ceb8bfe2)
 
 ### 4.6 - Design Patterns
 #### Command
