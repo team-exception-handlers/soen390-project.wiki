@@ -432,7 +432,11 @@ End-2-End testing was done using Maestro to verify that the application function
 
 ### 6.5 - Usability Testing
 
+For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. TO achieve this our app is deployed using vercel and integrated into some of our usability tests.
+
 #### 6.5.1 - Metrics
+
+Metrics we will track include how usable and simple our user interface is. See the tests results below for a screenshot of the results for a usability test we already created.
 
 #### 6.5.2 - Tools
 
