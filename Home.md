@@ -40,6 +40,19 @@ Overall, the sprint successfully delivered the key user-facing features for EPIC
 
 <img width="640" height="508" alt="Sprint 2" src="https://github.com/user-attachments/assets/98c51e1e-b4c5-4395-9980-43022146a4c2" />
 
+
+## Sprint 3 Summary
+This sprint was mainly focused on building the core routing and directions experience for the campus navigation app. Our goal was to let users choose a start and destination building, generate directions between SGW and Loyola, and support multiple transportation options, including public transit and the Concordia shuttle.
+
+All features were developed through pull requests with peer reviews and feedback from the team. We also wrote unit tests for the completed user stories and spent time testing the routing flow end-to-end to make sure the main user experience worked smoothly. The Transitous API was integrated to handle route generation and transportation modes.
+
+We ran into a few challenges during the sprint. Integrating Transitous and making sure routes worked correctly across two campuses took extra time to configure and test. Handling multiple transportation modes added complexity to the UI and routing logic. The shuttle feature also required time-aware logic to match real schedules. Another unexpected challenge was getting metro lines to display in the correct colours, which required additional mapping and styling work to keep the map consistent and readable.
+
+[User story (US) 2.2](https://github.com/orgs/team-exception-handlers/projects/2/views/18?pane=issue&itemId=3818945838&issue=team-exception-handlers%7Csoen390-project%7C12) was pushed to the next sprint.
+
+Overall, the sprint was successful and delivered the main routing functionality. Users can now search for buildings, generate directions between campuses, and choose how they want to travel, which brings us much closer to a complete navigation experience.
+
+
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 The application is being developed with microservices as the target architecture, as it provides strong flexibility when planning for sprint backlogs. Each planned feature (calendar imports, indoor routes, campus to campus travel, and bonus functionalities) can be developed and deployed independently. As of Sprint 2, the implementation focuses on a static campus map, which serves as a base component for integrating these additional services in upcoming sprints.
