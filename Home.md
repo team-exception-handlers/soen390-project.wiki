@@ -402,6 +402,28 @@ Campus to Campus Shuttle Directions View: This view allows the user to obtain sh
 <br>
 <img width="427" height="484" alt="Screenshot 2026-02-08 at 10 08 45 AM" src="https://github.com/user-attachments/assets/b31e3f8f-316b-4bca-832c-38d92f79b4de" />
 
+#### Screen 11: Outdoor directions to Indoor Point of Interest View
+Outdoor directions to Indoor Point of Interest View: This view allows the user to obtain outdoor directions to an indoor point of interest, such as the washroom
+<br> User Stories: US-4.1, US-4.2, US-4.4, US-4.5
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an indoor point of interest is selected while they are outside the building of the point of interest.
+<br>
+<img width="591" height="606" alt="Screenshot 2026-02-22 at 9 59 59 AM" src="https://github.com/user-attachments/assets/e062aead-dc9d-4d41-9684-5c78545e5fd0" />
+
+#### Screen 12: Indoor directions to Indoor Point of Interest View
+Indoor directions to Indoor Point of Interest View: This view allows the user to obtain indoor directions to an indoor point of interest, such as the washroom
+<br> User Stories: US-4.1, US-4.2, US-4.4, US-4.5
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an indoor point of interest is selected while they are located in the same building as the point of interest.
+<br>
+<img width="489" height="622" alt="Screenshot 2026-02-22 at 10 02 14 AM" src="https://github.com/user-attachments/assets/64e458fc-6a48-4b1c-a376-e9c9bd549d3a" />
+
+#### Screen 13: Directions to Outdoor Point of Interest View
+Directions to Outdoor Point of Interest View: This view allows the user to obtain directions to an outdoor point of interest, such as the Normand Bethune statue.
+<br> User Stories: US-5.1,US-5.2.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an outdoor point of interest is selected.
+<br>
+<img width="584" height="586" alt="Screenshot 2026-02-22 at 10 03 51 AM" src="https://github.com/user-attachments/assets/d2b5b97c-efe6-4bd5-91ae-b79ed34cde8c" />
+
+
 ## **6. Testing Plan and Report**
 
 ### 6.1 - Unit Testing
