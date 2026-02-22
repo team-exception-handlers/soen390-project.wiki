@@ -402,21 +402,63 @@ Campus to Campus Shuttle Directions View: This view allows the user to obtain sh
 <br>
 <img width="427" height="484" alt="Screenshot 2026-02-08 at 10 08 45 AM" src="https://github.com/user-attachments/assets/b31e3f8f-316b-4bca-832c-38d92f79b4de" />
 
-#### Screen 11: Outdoor directions to Indoor Point of Interest View
+#### Screen 11: Connect to google calendar
+Connect to google calendar view: This allows the user to connect their google calendar to the app.
+<br> User Stories: US-3.1.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the calendar tab and try to pair their google calendar.
+<br>
+<img width="378" height="406" alt="image" src="https://github.com/user-attachments/assets/a5696885-857f-4480-afd4-b78488252370" />
+
+#### Screen 12: Select among multiple calendars
+Select among multiple calendars view: This allows the user to choose between their multiple google calendars to import the one with course data.
+<br> User Stories: US-3.1, US-3.2.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the calendar tab and try to pair their google calendar.
+<br>
+<img width="441" height="395" alt="image" src="https://github.com/user-attachments/assets/fb720b3b-5b3a-442c-abd8-dcd806e64898" />
+
+#### Screen 13: Find the location of the classroom from the calendar event 
+Find the location of the classroom from the calendar event view: This allows the user to see their schedule for the day, which includes all courses they have in their calendar.
+<br> User Stories: US-3.3, US-3.4.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view once the calendar is paired.
+<br>
+<img width="405" height="406" alt="image" src="https://github.com/user-attachments/assets/a9cd9300-adde-4ed9-98d8-4bff06095ae7" />
+
+#### Screen 14: Accessibility Settings for students with disabilities
+Accessibility Settings view: This view allows the user to select which types of indoor transportation to use.
+<br> User Stories: US-4.3.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the accessibility settings button.
+<br>
+<img width="394" height="405" alt="image" src="https://github.com/user-attachments/assets/251b3ded-b7d6-4f68-ae38-7b87af2e0d79" />
+
+#### Screen 15: Be able to show directions between rooms in different floors
+Directions between different rooms view: This view allows the user to have the option to set the start or end locations to be inside of buildings.
+<br> User Stories: US-4.5, US-4.6.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when select the rooms and floors.
+<br>
+<img width="318" height="408" alt="image" src="https://github.com/user-attachments/assets/58e28bb7-1d3a-4586-845c-b3a8924a1fb5" />
+
+#### Screen 16: Locate rooms in the indoor maps for a specific floor
+Indoor maps for a specific floor view: This view allows the users to choose a destination room based on the floor of any building.
+<br> User Stories: US-4.1, US-4.4.
+<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they look at the map layout of a floor.
+<br>
+<img width="447" height="410" alt="image" src="https://github.com/user-attachments/assets/cfc651dd-27d4-436e-8c79-813798e095fd" />
+
+#### Screen 17: Outdoor directions to Indoor Point of Interest View
 Outdoor directions to Indoor Point of Interest View: This view allows the user to obtain outdoor directions to an indoor point of interest, such as the washroom
 <br> User Stories: US-4.1, US-4.2, US-4.4, US-4.5
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an indoor point of interest is selected while they are outside the building of the point of interest.
 <br>
 <img width="591" height="606" alt="Screenshot 2026-02-22 at 9 59 59 AM" src="https://github.com/user-attachments/assets/e062aead-dc9d-4d41-9684-5c78545e5fd0" />
 
-#### Screen 12: Indoor directions to Indoor Point of Interest View
+#### Screen 18: Indoor directions to Indoor Point of Interest View
 Indoor directions to Indoor Point of Interest View: This view allows the user to obtain indoor directions to an indoor point of interest, such as the washroom
 <br> User Stories: US-4.1, US-4.2, US-4.4, US-4.5
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an indoor point of interest is selected while they are located in the same building as the point of interest.
 <br>
 <img width="489" height="622" alt="Screenshot 2026-02-22 at 10 02 14 AM" src="https://github.com/user-attachments/assets/64e458fc-6a48-4b1c-a376-e9c9bd549d3a" />
 
-#### Screen 13: Directions to Outdoor Point of Interest View
+#### Screen 19: Directions to Outdoor Point of Interest View
 Directions to Outdoor Point of Interest View: This view allows the user to obtain directions to an outdoor point of interest, such as the Normand Bethune statue.
 <br> User Stories: US-5.1,US-5.2.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an outdoor point of interest is selected.
