@@ -63,7 +63,7 @@ Overall, the sprint was successful and delivered the main routing functionality.
 | US-2.6   |    14        | DONE   |
 | **Total**| **51**      | **44** |
 
-
+<img width="640" height="511" alt="sprint-3" src="https://github.com/user-attachments/assets/2557acde-6536-47c7-921e-312e235cbc29" />
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
