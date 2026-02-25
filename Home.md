@@ -602,11 +602,11 @@ The group used an organized code review process that combined automated quality 
 
 #### Codecov Sunburst
 
-https://codecov.io/gh/team-exception-handlers/soen390-project/graphs/sunburst.svg?token=F4F7IRJST3
+![Codecov Sunburst](https://codecov.io/gh/team-exception-handlers/soen390-project/graphs/sunburst.svg?token=F4F7IRJST3)
 
 #### Codecov Grid
 
-https://codecov.io/gh/team-exception-handlers/soen390-project/graphs/tree.svg?token=F4F7IRJST3
+![Codecov Grid](https://codecov.io/gh/team-exception-handlers/soen390-project/graphs/tree.svg?token=F4F7IRJST3)
 
 ## **11. Professional Ethics and Accountability**
 The campus navigation software has relatively low ethical risk, but several considerations were addressed during its design. Since the application includes indoor navigation and building layouts, access control is important to prevent misuse of sensitive information. To mitigate this risk, the system can be restricted to authenticated campus users and exclude sensitive areas from public visibility.
