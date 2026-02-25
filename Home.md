@@ -595,11 +595,18 @@ The group used an organized code review process that combined automated quality 
 
 
 ### SonarQube Summary
+
 <img width="1163" height="728" alt="image" src="https://github.com/user-attachments/assets/1624f6a6-2345-49e0-abc0-361cdacc7dd5" />
 
 ### Codecov Summary
-<img width="1361" height="680" alt="image" src="https://github.com/user-attachments/assets/55ef4586-3358-410a-88f0-bc4f8d933605" />
 
+#### Codecov Sunburst
+
+https://codecov.io/gh/team-exception-handlers/soen390-project/graphs/sunburst.svg?token=F4F7IRJST3
+
+#### Codecov Grid
+
+https://codecov.io/gh/team-exception-handlers/soen390-project/graphs/tree.svg?token=F4F7IRJST3
 
 ## **11. Professional Ethics and Accountability**
 The campus navigation software has relatively low ethical risk, but several considerations were addressed during its design. Since the application includes indoor navigation and building layouts, access control is important to prevent misuse of sensitive information. To mitigate this risk, the system can be restricted to authenticated campus users and exclude sensitive areas from public visibility.
