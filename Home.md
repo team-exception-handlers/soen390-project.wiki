@@ -337,14 +337,16 @@ Default Map View: This view allows the user to toggle between campuses, search f
 <br> User Stories: US-1.1, US-1.2, US-1.3.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when opening the app.
 <br>
-<img width="561" height="519" alt="Screenshot 2026-02-08 at 9 56 36 AM" src="https://github.com/user-attachments/assets/2677bd0f-5771-4d43-8e31-0d89d43a3ca0" />
+<img width="618" height="554" alt="Screenshot 2026-03-02 at 2 57 29 PM" src="https://github.com/user-attachments/assets/e0de98ba-03c9-4691-9380-b19279c5770a" />
+
 
 #### Screen 2: User Location View
 User Location View: This view allows the user to see where they are located on campus, and select a building for directions.
 <br> User Stories: US-1.1, US-1.2, US-1.3, US-1.4, US-2.1.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this once location services are enabled.
 <br>
-<img width="587" height="534" alt="Screenshot 2026-02-08 at 9 57 49 AM" src="https://github.com/user-attachments/assets/a6685ce5-a703-4017-ad7a-a7043290e27b" />
+<img width="541" height="549" alt="Screenshot 2026-03-02 at 2 57 57 PM" src="https://github.com/user-attachments/assets/3ce3dc1f-128e-469f-8f52-8064d1466358" />
+
 
 #### Screen 3: Additional Building Information View
 Additional Building Information View: This view allows the user to see additional information about the building they selected.
@@ -365,63 +367,63 @@ Campus to Campus Directions Prompt View: This view allows the user to be prompte
 <br> User Stories: US-1.1, US-1.3, US-2.4.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when selecting the campus which they are not situated on.
 <br>
-<img width="455" height="515" alt="Screenshot 2026-02-08 at 10 02 16 AM" src="https://github.com/user-attachments/assets/3afd8f5b-d4e4-4586-ba5d-4bea5d454d8d" />
+<img width="476" height="595" alt="Screenshot 2026-03-02 at 2 58 57 PM" src="https://github.com/user-attachments/assets/61d07d5e-3f87-44b9-a543-f31e0d471add" />
 
 #### Screen 6: Campus to Campus Directions View
 Campus to Campus Directions View: This view allows the user to select their method of transportation to reach the other campus.
 <br> User Stories: US-2.3, US-2.4, US-2.5, US-2.6.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when obtaining directions to the other campus
 <br>
-<img width="530" height="529" alt="Screenshot 2026-02-08 at 10 00 42 AM" src="https://github.com/user-attachments/assets/1540764c-37ca-4f53-9cef-2a19f9cf9d6b" />
+<img width="608" height="571" alt="Screenshot 2026-03-02 at 2 59 44 PM" src="https://github.com/user-attachments/assets/8ca3be62-02e1-4076-85e5-05913e9295a8" />
 
 #### Screen 7: Campus to Campus Walking Directions View
 Campus to Campus Walking Directions View: This view allows the user to obtain walking directions to the other campus.
 <br> User Stories: US-2.3, US-2.4, US-2.5.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when walking directions to the other campus are selected.
 <br>
-<img width="471" height="581" alt="Screenshot 2026-02-08 at 10 07 49 AM" src="https://github.com/user-attachments/assets/9b0b4437-d4fc-420c-beef-77edcfa0aebf" />
+<img width="541" height="619" alt="Screenshot 2026-03-02 at 3 00 33 PM" src="https://github.com/user-attachments/assets/fed6c596-6a9e-4963-bf60-57765fcb7b90" />
 
 #### Screen 8: Campus to Campus Driving Directions View
 Campus to Campus Walking Driving View: This view allows the user to obtain driving directions to the other campus.
 <br> User Stories: US-2.3, US-2.4, US-2.5.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when driving directions to the other campus are selected.
 <br>
-<img width="519" height="556" alt="Screenshot 2026-02-08 at 10 08 08 AM" src="https://github.com/user-attachments/assets/0e8988a6-a501-404e-9eed-058d307605de" />
+<img width="503" height="589" alt="Screenshot 2026-03-02 at 3 00 48 PM" src="https://github.com/user-attachments/assets/5b74b4ca-2301-41db-9541-6d038e74eba1" />
 
 #### Screen 9: Campus to Campus Public Transport Directions View
 Campus to Campus Public Transport Directions View: This view allows the user to obtain public transport directions to the other campus.
 <br> User Stories: US-2.3, US-2.4, US-2.5.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when public transport directions to the other campus are selected.
 <br>
-<img width="536" height="562" alt="Screenshot 2026-02-08 at 10 08 28 AM" src="https://github.com/user-attachments/assets/40f7b87d-710b-4dfc-8605-e5bc5d2b9175" />
+<img width="541" height="589" alt="Screenshot 2026-03-02 at 3 01 07 PM" src="https://github.com/user-attachments/assets/97e759ad-0d3d-4df1-bcc1-57d2c3092ff0" />
 
 #### Screen 10: Campus to Campus Shuttle Directions View
 Campus to Campus Shuttle Directions View: This view allows the user to obtain shuttle directions to the other campus.
 <br> User Stories: US-2.3, US-2.4, US-2.5, US-2.6.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when shuttle directions to the other campus are selected.
 <br>
-<img width="427" height="484" alt="Screenshot 2026-02-08 at 10 08 45 AM" src="https://github.com/user-attachments/assets/b31e3f8f-316b-4bca-832c-38d92f79b4de" />
+<img width="450" height="568" alt="Screenshot 2026-03-02 at 3 01 27 PM" src="https://github.com/user-attachments/assets/10bd8787-c95f-4c65-b25d-f1b0131ae842" />
 
 #### Screen 11: Connect to google calendar
 Connect to google calendar view: This allows the user to connect their google calendar to the app.
 <br> User Stories: US-3.1.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the calendar tab and try to pair their google calendar.
 <br>
-<img width="378" height="406" alt="image" src="https://github.com/user-attachments/assets/a5696885-857f-4480-afd4-b78488252370" />
+<img width="522" height="548" alt="Screenshot 2026-03-02 at 3 02 05 PM" src="https://github.com/user-attachments/assets/d13a52ff-a616-434e-9aeb-8d3fadaab4b7" />
 
 #### Screen 12: Select among multiple calendars
 Select among multiple calendars view: This allows the user to choose between their multiple google calendars to import the one with course data.
 <br> User Stories: US-3.1, US-3.2.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the calendar tab and try to pair their google calendar.
 <br>
-<img width="441" height="395" alt="image" src="https://github.com/user-attachments/assets/fb720b3b-5b3a-442c-abd8-dcd806e64898" />
+<img width="617" height="534" alt="Screenshot 2026-03-02 at 3 02 19 PM" src="https://github.com/user-attachments/assets/addb2995-74b6-4954-b0ea-949dd0af524c" />
 
 #### Screen 13: Find the location of the classroom from the calendar event 
 Find the location of the classroom from the calendar event view: This allows the user to see their schedule for the day, which includes all courses they have in their calendar.
 <br> User Stories: US-3.3, US-3.4.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view once the calendar is paired.
 <br>
-<img width="405" height="406" alt="image" src="https://github.com/user-attachments/assets/a9cd9300-adde-4ed9-98d8-4bff06095ae7" />
+<img width="594" height="561" alt="Screenshot 2026-03-02 at 3 02 50 PM" src="https://github.com/user-attachments/assets/aa055218-2eb3-4272-8301-cb01e082b9c6" />
 
 #### Screen 14: Accessibility Settings for students with disabilities
 Accessibility Settings view: This view allows the user to select which types of indoor transportation to use.
@@ -435,14 +437,14 @@ Directions between different rooms view: This view allows the user to have the o
 <br> User Stories: US-4.5, US-4.6.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when select the rooms and floors.
 <br>
-<img width="318" height="408" alt="image" src="https://github.com/user-attachments/assets/58e28bb7-1d3a-4586-845c-b3a8924a1fb5" />
+<img width="454" height="558" alt="Screenshot 2026-03-02 at 3 03 14 PM" src="https://github.com/user-attachments/assets/a947f620-aee7-464c-8742-c2d8f573e992" />
 
 #### Screen 16: Locate rooms in the indoor maps for a specific floor
 Indoor maps for a specific floor view: This view allows the users to choose a destination room based on the floor of any building.
 <br> User Stories: US-4.1, US-4.4.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they look at the map layout of a floor.
 <br>
-<img width="447" height="410" alt="image" src="https://github.com/user-attachments/assets/cfc651dd-27d4-436e-8c79-813798e095fd" />
+<img width="742" height="626" alt="Screenshot 2026-03-02 at 3 03 42 PM" src="https://github.com/user-attachments/assets/a93cec71-8493-4492-a89d-5a3209d8a223" />
 
 #### Screen 17: Outdoor directions to Indoor Point of Interest View
 Outdoor directions to Indoor Point of Interest View: This view allows the user to obtain outdoor directions to an indoor point of interest, such as the washroom
