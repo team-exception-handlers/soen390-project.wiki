@@ -518,6 +518,11 @@ The following is a screenshot of the code coverage report that is produced every
 <img width="1148" height="584" alt="image" src="https://github.com/user-attachments/assets/600ffbc7-bcc0-4b46-abb8-f8ef5e23c6fc" />
 
 ### 6.3 - Acceptance Testing
+
+Release 1: https://github.com/team-exception-handlers/soen390-project/issues?q=is%3Aissue%20state%3Aclosed%20label%3Aacceptance-test%20milestone%3A%22Sprint%20%232%22
+
+Release 2: https://github.com/team-exception-handlers/soen390-project/issues?q=is%3Aissue%20state%3Aclosed%20label%3Aacceptance-test%20milestone%3A%22Sprint%20%234%22
+
 ### 6.4 - System/End-2-End Tests
 End-2-End testing was done using Maestro to verify that the application functions correctly from the user’s perspective by simulating real user interactions across the application.
 
