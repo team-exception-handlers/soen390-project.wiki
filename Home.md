@@ -170,8 +170,35 @@ This Observer like behavior is really important because map UI, location updates
   **Rationale:** 
   Leaflet is easier to setup and some team members already have experience working with it while Google Maps is more complex to setup and requires the use of tokens but offers richer context and 3D views of buildings. Decision will be made once we start working on the outdoor campus map related tasks.
 
-- **Google Calendar API** for fetching classes from the user's calendar
 
+- **[Transitous API](https://transitous.org/) or [Google Maps Directions API](https://developers.google.com/maps/documentation/directions)** for route planning (public transit)
+
+  **Transitous API Pros:**
+  - Free and open-source based public transit routing service.
+  - Focused specifically on public transportation journey planning.
+  - Uses open transit data and open routing engines.
+  - No billing setup or Google Cloud configuration required.
+
+  **Transitous API Cons:**
+  - Community-run service without guaranteed uptime.
+  - Not intended for heavy commercial usage without permission.
+  - Smaller ecosystem and less documentation compared to Google.
+
+  **Google Maps Directions API Pros:**
+  - Supports multiple travel modes (driving, walking, cycling, transit).
+  - Very detailed route information and step-by-step navigation.
+  - Extensive documentation and long-term platform support.
+  - Integrates easily with other Google Maps services.
+
+  **Google Maps Directions API Cons:**
+  - Requires API keys, authentication, and billing setup.
+  - Slightly more complex to configure and manage.
+
+  **Rationale:**
+Transitous was chosen because it provides free, open-source public transit routing without requiring API billing or Google Cloud configuration. Since the project primarily focuses on transit-based route planning, Transitous offers the necessary functionality while aligning with open-data principles and keeping the system simpler to set up and maintain.
+
+
+- **Google Calendar API** for fetching classes from the user's calendar
 
   **Pros:**
   - Allows for easy integration with the user's existing calendar.
