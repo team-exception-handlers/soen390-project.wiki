@@ -608,14 +608,14 @@ An example of the results we got from our Lyssna ui test:
 #### 6.5.5 - Analysis and actions
 
 ## **7. Defect Tracking Report**
-**Release 1**
+**Release 1**\
 Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/333
 
 Bug 2: https://github.com/team-exception-handlers/soen390-project/issues/334
 
 Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
 
-**Release 2**
+**Release 2**\
 Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/381
 
 Bug 2: 
