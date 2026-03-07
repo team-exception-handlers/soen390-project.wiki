@@ -48,8 +48,6 @@ All features were developed through pull requests with peer reviews and feedback
 
 We ran into a few challenges during the sprint. Integrating Transitous and making sure routes worked correctly across two campuses took extra time to configure and test. Handling multiple transportation modes added complexity to the UI and routing logic. The shuttle feature also required time-aware logic to match real schedules. Another unexpected challenge was getting metro lines to display in the correct colours, which required additional mapping and styling work to keep the map consistent and readable.
 
-[User story (US) 2.2](https://github.com/orgs/team-exception-handlers/projects/2/views/18?pane=issue&itemId=3818945838&issue=team-exception-handlers%7Csoen390-project%7C12) was pushed to the next sprint.
-
 Overall, the sprint was successful and delivered the main routing functionality. Users can now search for buildings, generate directions between campuses, and choose how they want to travel, which brings us much closer to a complete navigation experience.
 
 
