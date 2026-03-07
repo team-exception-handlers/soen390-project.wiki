@@ -56,12 +56,12 @@ Overall, the sprint was successful and delivered the main routing functionality.
 | Story ID | Planned USP | Status |
 |----------|-------------|--------|
 | US-2.1   |    6        | DONE   | 
-| US-2.2   |    7        | PUSHED TO SPRINT 3   | 
+| US-2.2   |    7        | DONE   | 
 | US-2.3   |    10       | DONE   | 
 | US-2.4   |    8        | DONE   |
 | US-2.5   |    6        | DONE   |
 | US-2.6   |    14        | DONE   |
-| **Total**| **51**      | **44** |
+| **Total**| **51**      | **51** |
 
 <img width="640" height="511" alt="sprint-3" src="https://github.com/user-attachments/assets/2557acde-6536-47c7-921e-312e235cbc29" />
 
