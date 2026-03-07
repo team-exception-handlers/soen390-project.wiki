@@ -198,18 +198,29 @@ This Observer like behavior is really important because map UI, location updates
 Transitous was chosen because it provides free, open-source public transit routing without requiring API billing or Google Cloud configuration. Since the project primarily focuses on transit-based route planning, Transitous offers the necessary functionality while aligning with open-data principles and keeping the system simpler to set up and maintain.
 
 
-- **Google Calendar API** for fetching classes from the user's calendar
+- **[Google Calendar API](https://developers.google.com/workspace/calendar/api) or [Concordia Open Data API](https://www.concordia.ca/web/open-data.html)** for directions to the user's next class.
 
-  **Pros:**
-  - Allows for easy integration with the user's existing calendar.
-  - Well documented and used very frequently
- 
-  **Cons:**
-  - Requires authentication from the user, which increases the difficulty of implementation
-  - It is dependent on a third-party service.
+  **Google Calendar API Pros:**
+  - Allows the app to read upcoming events directly from the user's calendar.
+  - Users can select among multiple calendars.
+  - Well documented and widely used.
 
-  **Rationale:** 
-  It  will need to be used in later sprints when it comes to fetching classes from the user's calendar. We are still unsure about other alternatives. This section will be updated once we pick up progress on the calendar related tasks.
+  **Google Calendar API Cons:**
+  - Requires OAuth authentication and user permission.
+  - Depends on a third-party service.
+  - Only works if the user has their courses stored in Google Calendar.
+
+  **Concordia Open Data API Pros:**
+  - Provides official course schedule and classroom information from Concordia.
+  - Does not require users to maintain a separate calendar.
+  - Better aligned with university course and classroom data.
+
+  **Concordia Open Data API Cons:**
+  - Less documentation and fewer examples than Google APIs.
+  - May require additional work to map course schedules to a specific student.
+
+  **Rationale:**  
+  Google Calendar API was chosen because it allows the system to easily retrieve upcoming events and determine the user's next class based on the current time. It also supports selecting among multiple calendars and provides a well-documented and widely used API. Although it requires user authentication and depends on a third-party service, it simplifies identifying the next event and retrieving the classroom location compared to working directly with the university schedule data.
 
 ## **5. User Interface (UI) Design**
 ### 5.1 - Personas
