@@ -522,17 +522,63 @@ The following is a screenshot of the code coverage report that is produced every
 End-2-End testing was done using Maestro to verify that the application functions correctly from the user’s perspective by simulating real user interactions across the application.
 
 ### US-1.1: [Support both SGW and Loyola campus maps](https://github.com/team-exception-handlers/soen390-project/issues/6)  
+
+Links to: [AT-1.1](https://github.com/team-exception-handlers/soen390-project/issues/153)
+
 <img width="477" height="238" alt="Screenshot 2026-02-06 at 7 03 00 PM" src="https://github.com/user-attachments/assets/c16d2d30-0cdb-4f5a-abd3-d0cabd26777c" /> ![US1 1](https://github.com/user-attachments/assets/0db05577-5e35-434c-a72e-6dd4e57905b2)
 
 
 ### US-1.4: [Show the building I am currently located](https://github.com/team-exception-handlers/soen390-project/issues/9)
+
+Links to: [AT-1.4](https://github.com/team-exception-handlers/soen390-project/issues/156)
+
 <img width="405" height="135" alt="Screenshot 2026-02-06 at 7 47 20 PM" src="https://github.com/user-attachments/assets/fbb3a432-dca2-484e-ae32-eef55a418a56" /> ![US1 4](https://github.com/user-attachments/assets/f5d0efda-00c3-4a85-9983-f45b8a0520a2)
 
 ### US-1.5: [Show additional information for each building (pop-up information)](https://github.com/team-exception-handlers/soen390-project/issues/10) 
+
+Links to: [AT-1.5](https://github.com/team-exception-handlers/soen390-project/issues/157)
+
 <img width="526" height="203" alt="Screenshot 2026-02-06 at 7 50 40 PM" src="https://github.com/user-attachments/assets/f6d628f0-c5be-424a-bc42-a3dc062b0f3a" /> ![US1 5a](https://github.com/user-attachments/assets/1b2b4b3f-2e43-4b94-aae2-436974daa92a)
 
 ### US-1.5: With Campus Toggling
 <img width="620" height="335" alt="Screenshot 2026-02-06 at 7 55 38 PM" src="https://github.com/user-attachments/assets/458fa6bd-58d8-47be-83b0-7bb2ef7f231a" /> ![US1 5b](https://github.com/user-attachments/assets/fadb4bcb-8e91-47a4-b36f-705dc80d1fac)
+
+### US-2.1: [Be able to select a start and destination building](https://github.com/team-exception-handlers/soen390-project/issues/11)
+
+Links to: [AT-2.1](https://github.com/team-exception-handlers/soen390-project/issues/158)
+
+<img width="1063" height="448" alt="Screenshot 2026-02-26 at 4 16 32 AM" src="https://github.com/user-attachments/assets/1853e880-eefc-45b4-96b8-57c24e7fd968" /> ![us21](https://github.com/user-attachments/assets/9c01fe24-ed29-4182-af96-4de80f55d167)
+
+### US-2.2: [Be able to have the building I am currently located as the start](https://github.com/team-exception-handlers/soen390-project/issues/12) 
+
+Links to: [AT-2.2](https://github.com/team-exception-handlers/soen390-project/issues/159)
+
+<img width="594" height="191" alt="Screenshot 2026-02-26 at 4 17 02 AM" src="https://github.com/user-attachments/assets/71f2843d-2608-4c71-9ae6-21737632c1c2" /> ![Simulator Screen Recording - iPhone 17 Pro - 2026-02-26 at 04 16 51](https://github.com/user-attachments/assets/9eae0032-a35c-44cc-ac94-9e5323fec71b)
+
+### US-2.4: [Support directions from SGW to Loyola and vice versa](https://github.com/team-exception-handlers/soen390-project/issues/14)
+
+Links to: [AT-2.4](https://github.com/team-exception-handlers/soen390-project/issues/161)
+
+<img width="585" height="520" alt="Screenshot 2026-02-26 at 4 19 49 
+![us24](https://github.com/user-attachments/assets/759322f9-f653-467c-ad97-76c16b41284b)
+AM" src="https://github.com/user-attachments/assets/53dd9e1d-3f74-434e-88f5-8c5cf37005ef" /> ![us24](https://github.com/user-attachments/assets/d7e0152e-65a5-4a55-8459-0911ed09ae9e)
+
+### US-2.5: [Support multiple transportation ways (Walk, Car, Public transportation)](https://github.com/team-exception-handlers/soen390-project/issues/15)
+
+Links to: [AT-2.3](https://github.com/team-exception-handlers/soen390-project/issues/160) and [AT-2.5](https://github.com/team-exception-handlers/soen390-project/issues/162)
+
+### **Walking:**
+<img width="539" height="515" alt="2 5a" src="https://github.com/user-attachments/assets/97bddf36-b6a9-4801-944b-67b8ea5950b5" /> ![25a](https://github.com/user-attachments/assets/51914bb9-f8d3-4de6-a0e6-e9d3338aea47)
+
+### **Bike, Car, Public Transit:**
+<img width="531" height="664" alt="Screenshot 2026-02-26 at 2 21 45 PM" src="https://github.com/user-attachments/assets/2c3f96b3-77b2-4454-b303-0ba1a2217f17" /> ![25b](https://github.com/user-attachments/assets/6df85a42-3cdc-4e84-b83d-e9aaef1d9be5)
+
+### US-2.6: [Support for the Concordia Shuttle Service (time-aware and location aware)](https://github.com/team-exception-handlers/soen390-project/issues/16)
+
+Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/issues/163)
+
+<img width="535" height="594" alt="Screenshot 2026-02-26 at 4 23 39 AM" src="https://github.com/user-attachments/assets/cf9ed8cb-bdc2-428f-b65f-628deb39abe0" /> ![26](https://github.com/user-attachments/assets/d6e49dd1-9c17-4e34-8095-df46cbe3f4be)
+
 
 ### 6.5 - Usability Testing
 
