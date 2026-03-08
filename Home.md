@@ -445,58 +445,52 @@ Connect to google calendar view: This allows the user to connect their google ca
 <br> User Stories: US-3.1.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the calendar tab and try to pair their google calendar.
 <br>
-<img width="522" height="548" alt="Screenshot 2026-03-02 at 3 02 05 PM" src="https://github.com/user-attachments/assets/d13a52ff-a616-434e-9aeb-8d3fadaab4b7" />
+<img width="426" height="640" alt="image" src="https://github.com/user-attachments/assets/03e87475-bd85-402a-9442-0760f780bef0" />
 
-#### Screen 12: Select among multiple calendars
-Select among multiple calendars view: This allows the user to choose between their multiple google calendars to import the one with course data.
-<br> User Stories: US-3.1, US-3.2.
+
+#### Screen 12: Select among multiple calendars to find the location of the classroom from the calendar event 
+Select among multiple calendars view: This allows the user to choose between their multiple google calendars to import the one with course data. This also allows the user to see their schedule for the day, which includes all courses they have in their calendar.
+<br> User Stories: US-3.1, US-3.2, US-3.3, US-3.4.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the calendar tab and try to pair their google calendar.
 <br>
-<img width="617" height="534" alt="Screenshot 2026-03-02 at 3 02 19 PM" src="https://github.com/user-attachments/assets/addb2995-74b6-4954-b0ea-949dd0af524c" />
+<img width="464" height="620" alt="image" src="https://github.com/user-attachments/assets/5c18a57b-4c3c-4907-90dc-f547a2b9668d" />
 
-#### Screen 13: Find the location of the classroom from the calendar event 
-Find the location of the classroom from the calendar event view: This allows the user to see their schedule for the day, which includes all courses they have in their calendar.
-<br> User Stories: US-3.3, US-3.4.
-<br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view once the calendar is paired.
-<br>
-<img width="594" height="561" alt="Screenshot 2026-03-02 at 3 02 50 PM" src="https://github.com/user-attachments/assets/aa055218-2eb3-4272-8301-cb01e082b9c6" />
-
-#### Screen 14: Accessibility Settings for students with disabilities
+#### Screen 13: Accessibility Settings for students with disabilities
 Accessibility Settings view: This view allows the user to select which types of indoor transportation to use.
 <br> User Stories: US-4.3.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they select the accessibility settings button.
 <br>
 <img width="394" height="405" alt="image" src="https://github.com/user-attachments/assets/251b3ded-b7d6-4f68-ae38-7b87af2e0d79" />
 
-#### Screen 15: Be able to show directions between rooms in different floors
+#### Screen 14: Be able to show directions between rooms in different floors
 Directions between different rooms view: This view allows the user to have the option to set the start or end locations to be inside of buildings.
 <br> User Stories: US-4.5, US-4.6.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when select the rooms and floors.
 <br>
 <img width="454" height="558" alt="Screenshot 2026-03-02 at 3 03 14 PM" src="https://github.com/user-attachments/assets/a947f620-aee7-464c-8742-c2d8f573e992" />
 
-#### Screen 16: Locate rooms in the indoor maps for a specific floor
+#### Screen 15: Locate rooms in the indoor maps for a specific floor
 Indoor maps for a specific floor view: This view allows the users to choose a destination room based on the floor of any building.
 <br> User Stories: US-4.1, US-4.4.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when they look at the map layout of a floor.
 <br>
 <img width="742" height="626" alt="Screenshot 2026-03-02 at 3 03 42 PM" src="https://github.com/user-attachments/assets/a93cec71-8493-4492-a89d-5a3209d8a223" />
 
-#### Screen 17: Outdoor directions to Indoor Point of Interest View
+#### Screen 16: Outdoor directions to Indoor Point of Interest View
 Outdoor directions to Indoor Point of Interest View: This view allows the user to obtain outdoor directions to an indoor point of interest, such as the washroom
 <br> User Stories: US-4.1, US-4.2, US-4.4, US-4.5
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an indoor point of interest is selected while they are outside the building of the point of interest.
 <br>
 <img width="591" height="606" alt="Screenshot 2026-02-22 at 9 59 59 AM" src="https://github.com/user-attachments/assets/e062aead-dc9d-4d41-9684-5c78545e5fd0" />
 
-#### Screen 18: Indoor directions to Indoor Point of Interest View
+#### Screen 17: Indoor directions to Indoor Point of Interest View
 Indoor directions to Indoor Point of Interest View: This view allows the user to obtain indoor directions to an indoor point of interest, such as the washroom
 <br> User Stories: US-4.1, US-4.2, US-4.4, US-4.5
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an indoor point of interest is selected while they are located in the same building as the point of interest.
 <br>
 <img width="489" height="622" alt="Screenshot 2026-02-22 at 10 02 14 AM" src="https://github.com/user-attachments/assets/64e458fc-6a48-4b1c-a376-e9c9bd549d3a" />
 
-#### Screen 19: Directions to Outdoor Point of Interest View
+#### Screen 18: Directions to Outdoor Point of Interest View
 Directions to Outdoor Point of Interest View: This view allows the user to obtain directions to an outdoor point of interest, such as the Normand Bethune statue.
 <br> User Stories: US-5.1,US-5.2.
 <br> Personas: Sophie (Student), Dr. Smith (Professor), Annie (Visitor), Mark (Staff) all see this view when directions to an outdoor point of interest is selected.
