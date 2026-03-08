@@ -91,7 +91,7 @@ The Command design pattern allows a function to be encapsulated within an object
 ```
 CampusButton is a component that receives an onPress handler which stores the onCampusChange function, without needing to know the inner workings of that function. <br>
 For this project, the Command design pattern allows a clean separation between the UI elements and the business logic of the application, as it allows the behaviour of components such as CampusButton to be changed without changing how they are displayed. Additionally, if several actions need to be taken when an event such as onPress occurs, multiple functions can be called within the handler without needing to modify the component’s logic.
-
+Our [command commit](https://github.com/team-exception-handlers/soen390-project/commit/047f6e85285e616bcf062aaf4d0a812786d9dffe) where we implemented this design pattern
 
 #### Strategy
 The Strategy design pattern allows different algorithms to be selected at runtime through a common interface, instead of hardcoding one implementation everywhere. We have implemented a Strategy like behavior in routing and travel mode handling. In 'osrmDirections.ts', the route profile changes which routing backend URL is used:
@@ -116,6 +116,8 @@ useEffect(() => {
 }, [isDirectionsMode, destinationBuilding, actualOriginPoint, routeMode]);
 ```
 This Observer like behavior is really important because map UI, location updates, and routing are event driven. It keeps the app responsive to user actions and live location changes without tightly coupling every component to every other component.
+
+Our [Observer commit](https://github.com/team-exception-handlers/soen390-project/commit/a222525df6334bfb7be2f63575962c942cf34b7b) where we implemented this design pattern
 
 ### 4.7 - External Libraries
 - **[Lucide](https://lucide.dev/icons)** for UI elements such as icons.
