@@ -105,6 +105,8 @@ const OSRM_BASE_URLS: Record<RouteProfile, string> = {
 Then `buildOsrmRouteUrl(..., profile)` chooses the strategy based on routing profile.
 This is useful because routing logic can evolve (might add/remove transportation modes or even change API provider) without rewriting UI components. It keeps routing decisions modular and makes future changes easier.
 
+Our [commit link](https://github.com/team-exception-handlers/soen390-project/commit/a222525df6334bfb7be2f63575962c942cf34b7b) where we implemented our strategy design pattern
+
 
 #### Observer
 The Observer design pattern lets dependent parts in a system react automatically when changes happen. This can be done in React with state + effects. In `index.tsx`, we used `useEffect` to react to changes such as campus, destination, origin, or route mode to trigger side effects like location subscription updates or route fetching. For example, route loading runs when dependencies change:
