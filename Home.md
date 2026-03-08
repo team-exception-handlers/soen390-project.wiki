@@ -576,7 +576,8 @@ Links to: [AT-2.3](https://github.com/team-exception-handlers/soen390-project/is
 
 Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/issues/163)
 
-<img width="524" height="746" alt="Screenshot 2026-03-07 at 8 23 03 PM" src="https://github.com/user-attachments/assets/bfed2f13-f713-47c1-8294-2d5bfcc72c6c" /> ![shuttle](https://github.com/user-attachments/assets/d4e41c1d-1b9d-49ae-9de9-df73c616f1bd)
+<img width="437" height="614" alt="Screenshot 2026-03-08 at 11 45 11 AM" src="https://github.com/user-attachments/assets/8aa5f142-df83-4c52-849f-a2c4322bf467" /> ![shuttle-new](https://github.com/user-attachments/assets/650bdfbb-75df-4c81-b8b4-20c5d14abd7f)
+
 
 ### 6.5 - Usability Testing
 
