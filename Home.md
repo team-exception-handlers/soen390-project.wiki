@@ -610,9 +610,9 @@ Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/336
 **Release 2**\
 Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/381
 
-Bug 2: 
+Bug 2: https://github.com/team-exception-handlers/soen390-project/issues/383
 
-Bug 3:
+Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/386
 
 ## **8. Code Review Report**
 To guarantee code quality, accuracy, and conformity to project specifications, code reviews were carried out via GitHub Pull Requests. All feature implementations were submitted as pull requests and reviewed by one or more team members before being merged into the main branch. The review process was supported by automatic quality checks in addition to manual reviews.
