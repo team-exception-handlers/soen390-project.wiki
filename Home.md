@@ -63,6 +63,24 @@ Overall, the sprint was successful and delivered the main routing functionality.
 
 <img width="640" height="511" alt="sprint-3" src="https://github.com/user-attachments/assets/2557acde-6536-47c7-921e-312e235cbc29" />
 
+## Sprint 4 Summary
+This sprint was mainly focused on implementing features that connect our app with the user’s schedule and help them navigate to their next class. Our goal was to integrate Google Calendar, allow users to select between multiple calendars, and use upcoming events to determine the location of the next class. From there, we worked on generating directions so users can easily navigate to that classroom.
+
+All features were developed through pull requests with peer reviews and team feedback. We also added unit tests for the implemented features and worked on fixing security warnings reported by SonarQube to improve code quality. In addition, we created UI mockups for the user stories planned for the next release and began preparing the Release 2 presentation for the instructor.
+
+During the sprint, we faced a few challenges. Integrating Google Calendar and correctly retrieving events from different calendars required additional setup and testing. Additionally, our E2E Maestro Tests were running into unexpected problems when running on our PRs.
+
+Overall, the sprint was successful and delivered the main schedule-based navigation functionality. Users can now connect their Google Calendar, select which calendar to use, and the system can identify the location of their next class and generate directions to help them get there. This brings the app closer to providing a seamless campus navigation experience tied directly to a student’s schedule.
+
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| US-3.1   | 6           | DONE   |
+| US-3.2   | 4           | DONE   |
+| US-3.3   | 5           | DONE   |
+| US-3.4   | 10          | DONE   |
+| US-4.1   | 7           | DONE   |
+| **Total**| **32**      | **32** |
+
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 The application is being developed with microservices as the target architecture, as it provides strong flexibility when planning for sprint backlogs. Each planned feature (calendar imports, indoor routes, campus to campus travel, and bonus functionalities) can be developed and deployed independently. As of Sprint 2, the implementation focuses on a static campus map, which serves as a base component for integrating these additional services in upcoming sprints.
