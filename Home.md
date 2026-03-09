@@ -731,12 +731,12 @@ The group used an organized code review process that combined automated quality 
 
 | Description | Chart |
 |---|---|
-| Size | <img src="https://github.com/user-attachments/assets/292904e1-6006-4c1e-9b16-2e3a5922c731" width="800"/> |
-| Duplication | <img src="https://github.com/user-attachments/assets/a1b20711-9c77-401b-a06b-f244501dce50" width="800"/> |
-| Complexity | <img src="https://github.com/user-attachments/assets/02d5f963-6da6-44fe-becf-5ff7c30c898c" width="800"/> |
-| Technical Debt | <img src="https://github.com/user-attachments/assets/2859ec1f-6f11-4d79-9823-79c3ece723b8" width="800"/> |
-| Security Vulnerabilities | <img src="https://github.com/user-attachments/assets/343b4abc-7e95-41ea-bb40-264ecef2b5d1" width="800"/> |
-| Code Convention Violations | <img src="https://github.com/user-attachments/assets/622a97b6-c796-4774-99a9-f82c481f467f" width="800"/> |
+| Size | <img src="https://github.com/user-attachments/assets/b28ef0ff-7144-4429-ab6f-a893851bbe2e" width="800"/> |
+| Duplication | <img src="https://github.com/user-attachments/assets/d74f5ed6-ca07-4b74-ac15-0c11f41628ab" width="800"/> |
+| Complexity | <img src="https://github.com/user-attachments/assets/4fd7e34a-e1dd-416c-95cd-dd2c85471269" width="800"/>|
+| Technical Debt | <img src="https://github.com/user-attachments/assets/a2504e23-e9c7-4e45-a7f7-e1aa008d6c83" width="800"/> |
+| Security Vulnerabilities | <img src="https://github.com/user-attachments/assets/7f3884f0-fcf5-4d51-8435-c701e9d50895" width="800"/> |
+| Code Convention Violations | <img src="https://github.com/user-attachments/assets/e5be20c1-e7bd-4465-8f28-a2c73e98aa02" width="800"/> |
 
 
 
