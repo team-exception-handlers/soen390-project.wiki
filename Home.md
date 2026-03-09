@@ -723,9 +723,9 @@ The group used an organized code review process that combined automated quality 
 | **Update Node.js Module Import** | [Commit](https://github.com/team-exception-handlers/soen390-project/pull/377/changes/9d2b35a1e7abed8b25958b7aaa29e927e7034277) | SonarQube flagged Node.js built-in modules imported without the `node:` protocol (S7772). Updating imports ensures compliance with modern Node.js standards. |
 
 ## **10. Quality Measurements**
-| <img src="https://github.com/user-attachments/assets/58fb1634-f4fa-41ac-8a4c-e26e09cfd3d4" width="220"/> | <img src="https://github.com/user-attachments/assets/a61b72dc-2ded-4854-8fa7-5d41d2b83c1f" width="220"/> | <img src="https://github.com/user-attachments/assets/3902adc4-36f1-4be5-bb7d-f353b360de90" width="220"/> |
+| <img width="252" height="540" alt="image" src="https://github.com/user-attachments/assets/0fb064e4-1643-4f63-bf06-8b5dd035aae1" /> | <img width="250" height="594" alt="image" src="https://github.com/user-attachments/assets/20f56c51-7ae3-4c20-bcea-7ec57e3f211f" /> | <img width="253" height="174" alt="image" src="https://github.com/user-attachments/assets/37ceb9e0-273a-475b-ba64-a5d85ac5f32c" /> |
 |---|---|---|
-| <img src="https://github.com/user-attachments/assets/f2dd3b82-f266-4ed4-89f8-5ad218f6c7e7" width="220"/> | <img src="https://github.com/user-attachments/assets/566f45b4-0d65-42fb-9f66-f2e3ca88eebc" width="220"/> | <img src="https://github.com/user-attachments/assets/87d06745-1580-4f56-927f-064c38eb381e" width="220"/> |
+| <img width="256" height="700" alt="image" src="https://github.com/user-attachments/assets/af4dd985-72be-46cf-8234-6255d5936c28" /> | <img width="246" height="542" alt="image" src="https://github.com/user-attachments/assets/91acb23a-dd67-4c3b-b25c-5b88f0bccaad" /> | <img width="250" height="381" alt="image" src="https://github.com/user-attachments/assets/fb6a8ffe-d557-4633-98d8-600d26758333" /> |
 
 ### Measurement Charts
 
