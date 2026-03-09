@@ -61,7 +61,7 @@ Overall, the sprint was successful and delivered the main routing functionality.
 | US-2.6   |    14        | DONE   |
 | **Total**| **51**      | **51** |
 
-<img width="640" height="511" alt="sprint-3" src="https://github.com/user-attachments/assets/2557acde-6536-47c7-921e-312e235cbc29" />
+<img width="640" height="511" alt="sprint 3" src="https://github.com/user-attachments/assets/2557acde-6536-47c7-921e-312e235cbc29" />
 
 ## Sprint 4 Summary
 This sprint was mainly focused on implementing features that connect our app with the user’s schedule and help them navigate to their next class. Our goal was to integrate Google Calendar, allow users to select between multiple calendars, and use upcoming events to determine the location of the next class. From there, we worked on generating directions so users can easily navigate to that classroom.
@@ -80,6 +80,8 @@ Overall, the sprint was successful and delivered the main schedule-based navigat
 | US-3.4   | 10          | DONE   |
 | US-4.1   | 7           | DONE   |
 | **Total**| **32**      | **32** |
+
+<img width="652" height="492" alt="Sprint 4" src="https://github.com/user-attachments/assets/dbb877ed-f319-41a9-aa6e-7f534d12f488" />
 
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
