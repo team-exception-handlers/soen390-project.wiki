@@ -137,7 +137,7 @@ useEffect(() => {
 ```
 This Observer like behavior is really important because map UI, location updates, and routing are event driven. It keeps the app responsive to user actions and live location changes without tightly coupling every component to every other component.
 
-Our [Observer commit](https://github.com/team-exception-handlers/soen390-project/commit/2faa97cf063b47533375890a80eeefc2dbe41301) where we implemented this design pattern
+Our [Observer commit](https://github.com/team-exception-handlers/soen390-project/commit/a222525df6334bfb7be2f63575962c942cf34b7b) where we implemented this design pattern
 
 ### 4.7 - External Libraries
 - **[Lucide](https://lucide.dev/icons)** for UI elements such as icons.
