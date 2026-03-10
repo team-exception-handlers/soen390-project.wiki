@@ -605,7 +605,7 @@ Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/is
 
 ### 6.5 - Usability Testing
 
-For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. TO achieve this our app is deployed using vercel and integrated into our usability tests.
+For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. To achieve this our app is deployed using vercel and integrated into our usability tests.
 
 #### 6.5.1 - Metrics
 
@@ -621,12 +621,14 @@ Our team is tracking the following metrics for our tests:
 
 Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but only Maze includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: [https://app.lyssna.com/do/ndfukgfcowgy/eiwyed](https://app.lyssna.com/do/ndfukgfcowgy/eiwyed)
 
-Our team selected Maze as the tool we would use for the complete usability testing. The test we got testers to fill our is here: [https://t.maze.co/502834186](https://t.maze.co/502834186)
+Our team selected Maze as the tool we would use for the complete usability testing. The test we got testers to fill out is here: [https://t.maze.co/502834186](https://t.maze.co/502834186)
+
+For this preliminary test users were given the following task description: "Begin a navigation to the CL Annex. It's on the downtown SGW campus. Click 'End task' when the directions show up on screen."
 
 #### 6.5.3 - User group characteristics/Load characteristics
 
 Our preliminary testers included 4 students at Concordia and 2 others who were students at other universities:
-![live-cl-navigation_block-results_multiplechoice](https://github.com/user-attachments/assets/6d8ecd2b-7d89-4684-830d-e1999e51b067)
+<img width="684" height="275" alt="image" src="https://github.com/user-attachments/assets/f034fb5e-1d43-43b7-af1e-a789d2b774ca" />
 
 #### 6.5.4 - Test results
 
@@ -635,15 +637,18 @@ The dates that our preliminary users completed their tests:
 
 The report for our preliminary usability testing can be found here: [https://app.maze.co/report/live-CL-navigation/btxrp7mmdhs66k/f568f5fb](https://app.maze.co/report/live-CL-navigation/btxrp7mmdhs66k/f568f5fb)
 
-The testers were all able to to complete the given task:
 
+The testers were all able to to complete the given task:
 <img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/8eec5e78-4c60-4132-a2c3-ed7564cac72c" />
 
 And it took them an average of 39.5 seconds to complete:
 
 <img width="299" height="142" alt="image" src="https://github.com/user-attachments/assets/870c8923-e459-4a6a-a7ce-6a0951c4b131" />
 
+<img width="684" height="275" alt="image" src="https://github.com/user-attachments/assets/6635c277-1d59-4fb0-b82d-0af61221882d" />
 
+Testers were asked specifically what was their least favourite part of using the app:
+<img width="435" height="320" alt="image" src="https://github.com/user-attachments/assets/0f6de8ef-1baf-4c78-86c0-40b148a9dc0a" />
 
 #### 6.5.5 - Analysis and actions
 
