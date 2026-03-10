@@ -605,21 +605,37 @@ Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/is
 
 ### 6.5 - Usability Testing
 
-For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. TO achieve this our app is deployed using vercel and integrated into some of our usability tests.
+For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. TO achieve this our app is deployed using vercel and integrated into our usability tests.
 
 #### 6.5.1 - Metrics
 
-Metrics we will track include how usable and simple our user interface is. See the tests results below for a screenshot of the results for a usability test we already created.
+
 
 #### 6.5.2 - Tools
 
 Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but only Maze includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: https://app.lyssna.com/do/ndfukgfcowgy/eiwyed A preliminary live test made on Maze is here: https://t.maze.co/502834186
 
+Our team selected Maze as the tool we would use for the complete usability testing.
+
 #### 6.5.3 - User group characteristics/Load characteristics
+
+Our preliminary testers included 4 students at Concordia and 2 others who were students at other universities:
+![live-cl-navigation_block-results_multiplechoice](https://github.com/user-attachments/assets/6d8ecd2b-7d89-4684-830d-e1999e51b067)
+
 #### 6.5.4 - Test results
 
-An example of the results we got from our Lyssna ui test:
-<img width="766" height="597" alt="image" src="https://github.com/user-attachments/assets/3540a287-1c3c-4434-a332-ed1c95953917" />
+The dates that our preliminary users completed there tests:
+<img width="1021" height="650" alt="image" src="https://github.com/user-attachments/assets/87b85789-8365-49fe-bdfa-a22148bdbdfd" />
+
+The report for our preliminary usability testing can be found here: [https://app.maze.co/report/live-CL-navigation/btxrp7mmdhs66k/f568f5fb](https://app.maze.co/report/live-CL-navigation/btxrp7mmdhs66k/f568f5fb)
+
+The testers were all able to to complete the given task:
+<img width="1042" height="394" alt="image" src="https://github.com/user-attachments/assets/8eec5e78-4c60-4132-a2c3-ed7564cac72c" />
+
+And it took them an average of 39.5 seconds to complete:
+<img width="299" height="142" alt="image" src="https://github.com/user-attachments/assets/870c8923-e459-4a6a-a7ce-6a0951c4b131" />
+
+
 
 #### 6.5.5 - Analysis and actions
 
