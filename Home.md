@@ -655,7 +655,7 @@ Testers were asked specifically what was their least favourite part of using the
 
 #### 6.5.5 - Analysis and actions
 
-We will use the feedback obtained during our usability testing to improve our user interface and app.
+We will use the feedback obtained during our usability testing to improve our user interface and app. The only issue experienced during this preliminary testing was that the app opens as a full window when on desktop. To solve this issue for the full testing we will explicitly tell testers to make the tab into roughly phone size. We will use the feedback obtained during our usability testing to improve our user interface and app.
 
 ## **7. Defect Tracking Report**
 **Release 1**\
