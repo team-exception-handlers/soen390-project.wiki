@@ -607,6 +607,15 @@ Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/is
 
 For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. To achieve this our app is deployed using vercel and integrated into our usability tests.
 
+#### Research
+
+Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but only Maze includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: [https://app.lyssna.com/do/ndfukgfcowgy/eiwyed](https://app.lyssna.com/do/ndfukgfcowgy/eiwyed)
+
+| Tool | Pros | Cons |
+|----------|-------------|--------|
+| Lyssna | Has live website testing and screen capture | Requires payment for both of those features | 
+| Maze | Has live website testing and screen capture | Both of those features available on the free plan |
+
 #### 6.5.1 - Metrics
 
 Our team is tracking the following metrics for our tests:
@@ -618,8 +627,6 @@ Our team is tracking the following metrics for our tests:
 - Open ended comment collection
 
 #### 6.5.2 - Tools
-
-Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but only Maze includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: [https://app.lyssna.com/do/ndfukgfcowgy/eiwyed](https://app.lyssna.com/do/ndfukgfcowgy/eiwyed)
 
 Our team selected Maze as the tool we would use for the complete usability testing. The preliminary test we got testers to fill out is here: [https://t.maze.co/502834186](https://t.maze.co/502834186)
 
