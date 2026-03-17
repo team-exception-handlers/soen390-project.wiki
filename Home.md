@@ -607,26 +607,30 @@ Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/is
 
 For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. To achieve this our app is deployed using vercel and integrated into our usability tests.
 
-#### Research
+#### 6.5.1 - Metrics
+
+| Metric                                   | Description                                                                |
+|------------------------------------------|----------------------------------------------------------------------------|
+| Task completion rate                     | Measures whether users successfully completed the assigned task            |
+| Time taken to complete test              | Tracks how long participants needed to finish the task                     |
+| Path taken                               | Describes how the user navigated (e.g., map click vs. search)              |
+| Satisfaction with the user interface     | Captures user satisfaction with the interface                              |
+| Open-ended comment collection            | Gathers qualitative feedback and user comments                             |
+| Error rate                               | Counts mistakes made (e.g., wrong building selected, misclicks)            |
+| Number of interactions                   | Tracks clicks/taps needed to complete a task                               |
+| First-click accuracy                     | Measures whether the first action taken is correct                         |
+| Wayfinding confidence                    | Captures how confident users feel while navigating                         |
+| Help usage                               | Measures how often users rely on help or instructions                      |
+| Cognitive load (self-reported)           | Captures perceived mental effort during tasks                              |
+
+#### 6.5.2 - Tools
 
 Our team first investigated Lyssna and Maze for usability testing. Both have certain features available on their free plans but only Maze includes live screen recording while testing the app. A preliminary ui test on Lyssna is available here: [https://app.lyssna.com/do/ndfukgfcowgy/eiwyed](https://app.lyssna.com/do/ndfukgfcowgy/eiwyed)
 
 | Tool | Pros | Cons |
-|----------|-------------|--------|
-| Lyssna | Has live website testing and screen capture | Requires payment for both of those features | 
-| Maze | Has live website testing and screen capture | Both of those features available on the free plan |
-
-#### 6.5.1 - Metrics
-
-Our team is tracking the following metrics for our tests:
-- Connection to Concordia (e.g. student, faculty, other)
-- Task completion rate
-- Time taken to complete test
-- Path taken (example: used the map to click on the building or searched for building)
-- Satisfaction with the user interface
-- Open ended comment collection
-
-#### 6.5.2 - Tools
+|--------|------------------------------------------|------------------------------------------|
+| Lyssna | Includes features: live website testing, screen capture, accessible online link, all types of questions, automatic report generation. | Requires payment live website testing and screen capture | 
+| Maze | Includes features: live website testing, screen capture, accessible online link, all types of questions, automatic report generation. Regularly used in industry. | All required features are available on their free plan |
 
 Our team selected Maze as the tool we would use for the complete usability testing. The preliminary test we got testers to fill out is here: [https://t.maze.co/502834186](https://t.maze.co/502834186)
 
