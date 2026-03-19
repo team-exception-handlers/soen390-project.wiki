@@ -619,7 +619,6 @@ For usability testing, our team looked to create online tests that would allow o
 | Error rate                               | Counts mistakes made (e.g., wrong building selected, misclicks)            |
 | Number of interactions                   | Tracks clicks/taps needed to complete a task                               |
 | First-click accuracy                     | Measures whether the first action taken is correct                         |
-| Wayfinding confidence                    | Captures how confident users feel while navigating                         |
 | Help usage                               | Measures how often users rely on help or instructions                      |
 | Cognitive load (self-reported)           | Captures perceived mental effort during tasks                              |
 
@@ -635,6 +634,8 @@ Our team first investigated Lyssna and Maze for usability testing. Both have cer
 Our team selected Maze as the tool we would use for the complete usability testing. The preliminary test we got testers to fill out is here: [https://t.maze.co/502834186](https://t.maze.co/502834186)
 
 For this preliminary test users were given the following task description: "Begin a navigation to the CL Annex. It's on the downtown SGW campus. Click 'End task' when the directions show up on screen."
+
+There were 2 issues experienced during this preliminary testing. First, in the test the app link opens as a full window when on desktop. Second, and partially related to the first, is that mobile phones do not allow for the screen recording of the task completion. To solve these issues for the full testing we will have testers use a computer for the test and give them instructions to make the app tab into roughly phone size. We will use the feedback obtained during our usability testing to improve our user interface and app.
 
 #### 6.5.3 - User group characteristics/Load characteristics
 
@@ -670,7 +671,6 @@ Testers were asked specifically what was their least favourite part of using the
 
 #### 6.5.5 - Analysis and actions
 
-There were 2 issues experienced during this preliminary testing. First, in the test the app link opens as a full window when on desktop. Second, and partially related to the first, is that mobile phones do not allow for the screen recording of the task completion. To solve these issues for the full testing we will have testers use a computer for the test and give them instructions to make the app tab into roughly phone size. We will use the feedback obtained during our usability testing to improve our user interface and app.
 
 ## **7. Defect Tracking Report**
 **Release 1**\
