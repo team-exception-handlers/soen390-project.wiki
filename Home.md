@@ -602,6 +602,23 @@ Links to: [AT-2.6](https://github.com/team-exception-handlers/soen390-project/is
 
 <img width="437" height="614" alt="Screenshot 2026-03-08 at 11 45 11 AM" src="https://github.com/user-attachments/assets/8aa5f142-df83-4c52-849f-a2c4322bf467" /> ![shuttle-new](https://github.com/user-attachments/assets/650bdfbb-75df-4c81-b8b4-20c5d14abd7f)
 
+### US-3.1: [Connect to Google Calendar](https://github.com/team-exception-handlers/soen390-project/issues/17)
+
+Links to: [AT-3.1](https://github.com/team-exception-handlers/soen390-project/issues/164)
+
+<img width="483" height="152" alt="Image" src="https://github.com/user-attachments/assets/a06efdec-c670-4750-b9c0-93118c87c837" />  ![Image](https://github.com/user-attachments/assets/e525a9d2-9ae8-4883-90bf-8f5ba471654b)
+
+### [US-3.2: Select among multiple calendars (assume the calendar includes my courses)](https://github.com/team-exception-handlers/soen390-project/issues/18) and [US-3.3 - Find the location of the classroom from the next (upcoming) Calendar Event](https://github.com/team-exception-handlers/soen390-project/issues/19)
+
+Links to: [AT-3.2](https://github.com/team-exception-handlers/soen390-project/issues/165) and [AT-3.3](https://github.com/team-exception-handlers/soen390-project/issues/166)
+
+<img width="486" height="172" alt="Image" src="https://github.com/user-attachments/assets/7f2b7720-ef68-4e75-9c27-b8004fd227ba" /> ![Image](https://github.com/user-attachments/assets/953f9fec-b0db-4e36-a067-6647c53753f1)
+
+### [US-3.4: Generate directions to my next class (based on the current time)](https://github.com/team-exception-handlers/soen390-project/issues/20)
+
+Links to: [AT-3.4](https://github.com/team-exception-handlers/soen390-project/issues/167)
+
+<img width="480" height="160" alt="Image" src="https://github.com/user-attachments/assets/7eddac71-dafc-46cf-aea4-7a08837b2348" /> ![Image](https://github.com/user-attachments/assets/cb7a471f-3fc9-4948-9664-ec7ba6931aed)
 
 ### 6.5 - Usability Testing
 
