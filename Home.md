@@ -633,10 +633,9 @@ For usability testing, our team looked to create online tests that would allow o
 | Path taken                               | Describes how the user navigated (e.g., map click vs. search)              |
 | Satisfaction with the user interface     | Captures user satisfaction with the interface                              |
 | Open-ended comment collection            | Gathers qualitative feedback and user comments                             |
-| Error rate                               | Counts mistakes made (e.g., wrong building selected, misclicks)            |
-| Number of interactions                   | Tracks clicks/taps needed to complete a task                               |
+| Number of interactions                   | Tracks number of clicks/taps                                               |
 | First-click accuracy                     | Measures whether the first action taken is correct                         |
-| Help usage                               | Measures how often users rely on help or instructions                      |
+| Click heatmap                            | Captures location of aggregated clicks on the ui                           |
 | Cognitive load (self-reported)           | Captures perceived mental effort during tasks                              |
 
 #### 6.5.2 - Tools
