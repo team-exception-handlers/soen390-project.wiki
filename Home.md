@@ -655,8 +655,8 @@ There were 2 issues experienced during this preliminary testing. First, in the t
 
 #### 6.5.3 - User group characteristics/Load characteristics
 
-Our preliminary testers included 4 students at Concordia and 2 others who were students at other universities:
-<img width="684" height="275" alt="image" src="https://github.com/user-attachments/assets/f034fb5e-1d43-43b7-af1e-a789d2b774ca" />
+Our testers include majority students at Concordia:
+<img width="1253" height="675" alt="image" src="https://github.com/user-attachments/assets/062807c3-3136-43bc-9f8f-6831ee945a62" />
 
 #### 6.5.4 - Test results
 
