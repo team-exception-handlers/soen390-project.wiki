@@ -612,7 +612,8 @@ Links to: [AT-3.1](https://github.com/team-exception-handlers/soen390-project/is
 
 Links to: [AT-3.2](https://github.com/team-exception-handlers/soen390-project/issues/165) and [AT-3.3](https://github.com/team-exception-handlers/soen390-project/issues/166)
 
-<img width="486" height="172" alt="Image" src="https://github.com/user-attachments/assets/7f2b7720-ef68-4e75-9c27-b8004fd227ba" /> ![Image](https://github.com/user-attachments/assets/953f9fec-b0db-4e36-a067-6647c53753f1)
+<img width="455" height="191" alt="Screenshot 2026-03-19 at 10 30 08 PM" src="https://github.com/user-attachments/assets/66156164-cda4-4154-8be5-74c0bbb80f96" />![Adobe Express - Simulator Screen Recording - iPhone 17 Pro - 2026-03-21 at 17 02 27](https://github.com/user-attachments/assets/0dcc7943-91e5-47a9-be9a-cbb9f32ee6be)
+
 
 ### [US-3.4: Generate directions to my next class (based on the current time)](https://github.com/team-exception-handlers/soen390-project/issues/20)
 
