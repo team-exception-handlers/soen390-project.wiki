@@ -608,12 +608,17 @@ Links to: [AT-3.1](https://github.com/team-exception-handlers/soen390-project/is
 
 <img width="483" height="152" alt="Image" src="https://github.com/user-attachments/assets/a06efdec-c670-4750-b9c0-93118c87c837" />  ![Image](https://github.com/user-attachments/assets/e525a9d2-9ae8-4883-90bf-8f5ba471654b)
 
-### [US-3.2: Select among multiple calendars (assume the calendar includes my courses)](https://github.com/team-exception-handlers/soen390-project/issues/18) and [US-3.3 - Find the location of the classroom from the next (upcoming) Calendar Event](https://github.com/team-exception-handlers/soen390-project/issues/19)
+### [US-3.2: Select among multiple calendars (assume the calendar includes my courses)](https://github.com/team-exception-handlers/soen390-project/issues/18) 
 
-Links to: [AT-3.2](https://github.com/team-exception-handlers/soen390-project/issues/165) and [AT-3.3](https://github.com/team-exception-handlers/soen390-project/issues/166)
+Links to: [AT-3.2](https://github.com/team-exception-handlers/soen390-project/issues/165) 
 
 <img width="455" height="191" alt="Screenshot 2026-03-19 at 10 30 08 PM" src="https://github.com/user-attachments/assets/66156164-cda4-4154-8be5-74c0bbb80f96" />![Adobe Express - Simulator Screen Recording - iPhone 17 Pro - 2026-03-21 at 17 02 27](https://github.com/user-attachments/assets/0dcc7943-91e5-47a9-be9a-cbb9f32ee6be)
 
+### [US-3.3 - Find the location of the classroom from the next (upcoming) Calendar Event](https://github.com/team-exception-handlers/soen390-project/issues/19)
+
+Links to: [AT-3.3](https://github.com/team-exception-handlers/soen390-project/issues/166)
+
+<img width="444" height="123" alt="Image" src="https://github.com/user-attachments/assets/8c6e7681-ae1c-48a6-9ec5-76672aeb6f04" /> ![Image](https://github.com/user-attachments/assets/6938902b-91c5-4e2b-b145-2f64afb7026d)
 
 ### [US-3.4: Generate directions to my next class (based on the current time)](https://github.com/team-exception-handlers/soen390-project/issues/20)
 
