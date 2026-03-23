@@ -718,12 +718,14 @@ Task: Begin a navigation from the H building (on SGW campus) to the RA building 
 
 An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: 
 
-| UI improvement                                                                   | Implemented in PR |
-|----------------------------------------------------------------------------------|-------------------|
-| Make the search bar cursor visible                                               |                   |
-| Make buildings that are on the other campus searchable                           |                   |
-| Ensure that the campus toggle is not covered by the android bezel                |                   |
-| Make the walking instructions pop up lower so that the other options are visible |                   |
+Through analysis of the usability results, the following ui improvements were discovered.
+| UI improvement                                                                                                  | Implemented in PR |
+|-----------------------------------------------------------------------------------------------------------------|-------------------|
+| Make the search bar cursor visible when the user has the search bar selected                                    |                   |
+| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola) |                   |
+| Ensure that the campus toggle is not covered by the android bezel                                               |                   |
+| Make the walking instructions pop up lower so that the other options are visible                                |                   |
+| Move the location reminder slightly further up the screen so that it does not clip with the android back button |                   |
 
 ## **7. Defect Tracking Report**
 **Release 1**\
