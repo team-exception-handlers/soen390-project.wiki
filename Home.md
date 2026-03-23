@@ -676,30 +676,17 @@ Our testers are majority students at Concordia. Those that are not Concordia stu
 
 #### 6.5.4 - Test results
 
+##### Preliminary Testing (Sprint 4)
+
 The dates that our preliminary users completed their tests (Also shown is the device and length it took each tester to complete the given task):
 
 <img width="500" height="325" alt="image" src="https://github.com/user-attachments/assets/87b85789-8365-49fe-bdfa-a22148bdbdfd" />
 
 The report for our preliminary usability testing can be found here: [https://app.maze.co/report/live-CL-navigation/btxrp7mmdhs66k/f568f5fb](https://app.maze.co/report/live-CL-navigation/btxrp7mmdhs66k/f568f5fb)
 
+##### Full Testing (Sprint 5)
 
-
-The testers were all able to to complete the given task:
-
-<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/8eec5e78-4c60-4132-a2c3-ed7564cac72c" />
-
-
-And it took them an average of 39.5 seconds to complete:
-
-<img width="299" height="142" alt="image" src="https://github.com/user-attachments/assets/870c8923-e459-4a6a-a7ce-6a0951c4b131" />
-
-
-Satisfaction with the user interface:
-<img width="684" height="275" alt="image" src="https://github.com/user-attachments/assets/6635c277-1d59-4fb0-b82d-0af61221882d" />
-
-
-Testers were asked specifically what was their least favourite part of using the app:
-<img width="435" height="320" alt="image" src="https://github.com/user-attachments/assets/0f6de8ef-1baf-4c78-86c0-40b148a9dc0a" />
+The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro](https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro)
 
 #### 6.5.5 - Analysis and actions
 
