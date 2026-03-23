@@ -703,7 +703,15 @@ Task: Search for the LB building (average completion: 68.76s)
 ![maze_screenshot_interaction (1)](https://github.com/user-attachments/assets/900aedfb-85c2-4837-8ff5-ebac9d8d9c25)
 ![maze_screenshot_interaction](https://github.com/user-attachments/assets/8bb1b02f-df8d-48f7-88a8-6240f5f40599)
 
-Task: Search for the LB building (average completion: 68.76s)
+Task: Begin a navigation from H110 to H260 (H building is on SGW campus). (average completion: 70.48s)
+
+![maze_screenshot_interaction](https://github.com/user-attachments/assets/9b32d290-6a96-46aa-b971-15d39b0a8894)
+![maze_screenshot_interaction (1)](https://github.com/user-attachments/assets/7c5b079f-6824-4b93-ac1e-8ed55ff6f411)
+
+Task: Begin a navigation from the H building (on SGW campus) to the RA building (on Loyola campus) using the shuttle. (average completion: 24.65s)
+
+![maze_screenshot_interaction](https://github.com/user-attachments/assets/c20475eb-64cd-4408-a281-09a92940be60)
+![maze_screenshot_interaction (1)](https://github.com/user-attachments/assets/473459d4-8ae1-4cb8-b483-d64e4bf8b3f8)
 
 
 #### 6.5.5 - Analysis and actions
