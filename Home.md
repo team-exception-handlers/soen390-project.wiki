@@ -716,6 +716,14 @@ Task: Begin a navigation from the H building (on SGW campus) to the RA building 
 
 #### 6.5.5 - Analysis and actions
 
+An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: 
+
+| UI improvement                                                                   | Implemented in PR |
+|----------------------------------------------------------------------------------|-------------------|
+| Make the search bar cursor visible                                               |                   |
+| Make buildings that are on the other campus searchable                           |                   |
+| Ensure that the campus toggle is not covered by the android bezel                |                   |
+| Make the walking instructions pop up lower so that the other options are visible |                   |
 
 ## **7. Defect Tracking Report**
 **Release 1**\
