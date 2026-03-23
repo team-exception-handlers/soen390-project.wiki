@@ -666,7 +666,7 @@ We will use the feedback obtained during our usability testing to improve our us
 
 #### 6.5.3 - User group characteristics/Load characteristics
 
-Our testers are majority students at Concordia. Those that are not Concordia students still fit into our target users as either the student age or the faculty age.
+Our testers are majority students at Concordia. Those that are not Concordia students still fit into our target users as either the student demographic or the faculty/staff demographic.
 
 
 <img width="600" height="335" alt="image" src="https://github.com/user-attachments/assets/562793da-20b8-4ff9-b86d-c3ff00cafddd" />
@@ -687,6 +687,11 @@ The report for our preliminary usability testing can be found here: [https://app
 ##### Full Testing (Sprint 5)
 
 The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro](https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro)
+
+Task: Toggle to the Loyola campus 
+Average completion: 6.49s
+
+![maze_screenshot_interaction](https://github.com/user-attachments/assets/01924ecc-9c5f-4b01-8575-467dcee90d4f)
 
 #### 6.5.5 - Analysis and actions
 
