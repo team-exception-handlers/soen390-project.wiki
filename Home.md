@@ -666,7 +666,9 @@ We will use the feedback obtained during our usability testing to improve our us
 
 #### 6.5.3 - User group characteristics/Load characteristics
 
-Our testers are majority students at Concordia. Those that are not Concordia students still fit into our target users as either the student demographic or the faculty/staff demographic.
+Our testers are majority students at Concordia. Those that are not Concordia students still fit into our target users as either the student demographic or the faculty/staff demographic:
+- Average age: 24.54
+- Median age: 22
 
 <img width="600" height="369" alt="image" src="https://github.com/user-attachments/assets/387d2a45-a5de-4e21-81eb-3949bbf1ae6d" />
 <img width="600" height="335" alt="image" src="https://github.com/user-attachments/assets/562793da-20b8-4ff9-b86d-c3ff00cafddd" />
