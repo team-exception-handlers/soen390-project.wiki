@@ -688,10 +688,23 @@ The report for our preliminary usability testing can be found here: [https://app
 
 The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro](https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro)
 
-Task: Toggle to the Loyola campus 
-Average completion: 6.49s
+Task: Toggle to the Loyola campus (average completion: 6.49s)
 
 ![maze_screenshot_interaction](https://github.com/user-attachments/assets/01924ecc-9c5f-4b01-8575-467dcee90d4f)
+![maze_screenshot_interaction (3)](https://github.com/user-attachments/assets/ab8c7319-b5eb-4819-b8d4-82a1791698f9)
+
+Task: Add your google calendar (average completion: 57.69s)
+
+![maze_screenshot_interaction (2)](https://github.com/user-attachments/assets/50ec8a29-0f9f-4b8e-b77d-e48b0d8bd82b)
+![maze_screenshot_interaction](https://github.com/user-attachments/assets/d51eadcd-a8c7-417b-ba89-e04bdf54b407)
+
+Task: Search for the LB building (average completion: 68.76s)
+
+![maze_screenshot_interaction (1)](https://github.com/user-attachments/assets/900aedfb-85c2-4837-8ff5-ebac9d8d9c25)
+![maze_screenshot_interaction](https://github.com/user-attachments/assets/8bb1b02f-df8d-48f7-88a8-6240f5f40599)
+
+Task: Search for the LB building (average completion: 68.76s)
+
 
 #### 6.5.5 - Analysis and actions
 
