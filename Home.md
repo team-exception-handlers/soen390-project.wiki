@@ -662,16 +662,14 @@ Our team selected Maze as the tool we would use for the complete usability testi
 
 For this preliminary test users were given the following task description: "Begin a navigation to the CL Annex. It's on the downtown SGW campus. Click 'End task' when the directions show up on screen."
 
-There were 2 issues experienced during this preliminary testing. First, in the test the app link opens as a full window when on desktop. Second, and partially related to the first, is that mobile phones do not allow for the screen recording of the task completion. To solve these issues for the full testing we will have testers use a computer for the test. We will use the feedback obtained during our usability testing to improve our user interface and app.
+We will use the feedback obtained during our usability testing to improve our user interface and app.
 
 #### 6.5.3 - User group characteristics/Load characteristics
 
-Our testers include majority students at Concordia:
-<img width="600" height="335" alt="image" src="https://github.com/user-attachments/assets/062807c3-3136-43bc-9f8f-6831ee945a62" />
+Our testers are majority students at Concordia. Those that are not Concordia students still fit into our target users as either the student age or the faculty age.
+<img width="1255" height="678" alt="image" src="https://github.com/user-attachments/assets/562793da-20b8-4ff9-b86d-c3ff00cafddd" />
 
-<img width="600" height="275" alt="image" src="https://github.com/user-attachments/assets/680cfab3-6e15-4d89-854e-58ff062ccab7" />
 
-<img width="600" height="340" alt="image" src="https://github.com/user-attachments/assets/38380d21-945d-43f2-abcd-52dc7aa14c74" />
 
 #### 6.5.4 - Test results
 
