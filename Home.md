@@ -668,7 +668,7 @@ We will use the feedback obtained during our usability testing to improve our us
 
 Our testers are majority students at Concordia. Those that are not Concordia students still fit into our target users as either the student demographic or the faculty/staff demographic.
 
-
+<img width="600" height="369" alt="image" src="https://github.com/user-attachments/assets/387d2a45-a5de-4e21-81eb-3949bbf1ae6d" />
 <img width="600" height="335" alt="image" src="https://github.com/user-attachments/assets/562793da-20b8-4ff9-b86d-c3ff00cafddd" />
 <img width="600" height="265" alt="image" src="https://github.com/user-attachments/assets/eda698e4-2f25-4c3f-85f0-34e59ed1083e" />
 <img width="600" height="340" alt="image" src="https://github.com/user-attachments/assets/2a49a47e-54ac-4442-ab57-86ef3a3dd790" />
