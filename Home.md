@@ -716,7 +716,7 @@ Task: Begin a navigation from the H building (on SGW campus) to the RA building 
 
 #### 6.5.5 - Analysis and actions
 
-An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: 
+An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: https://github.com/team-exception-handlers/soen390-project/issues/408
 
 Through analysis of the usability results, the following ui improvements were discovered.
 | UI improvement                                                                                                  | Implemented in PR |
@@ -741,6 +741,15 @@ Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/381
 Bug 2: https://github.com/team-exception-handlers/soen390-project/issues/383
 
 Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/386
+
+**Release 3**\
+Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/408
+
+Bug 2: https://github.com/team-exception-handlers/soen390-project/issues/404
+
+Bug 3: https://github.com/team-exception-handlers/soen390-project/issues/396
+
+Bug 4: https://github.com/team-exception-handlers/soen390-project/issues/394
 
 ## **8. Code Review Report**
 To guarantee code quality, accuracy, and conformity to project specifications, code reviews were carried out via GitHub Pull Requests. All feature implementations were submitted as pull requests and reviewed by one or more team members before being merged into the main branch. The review process was supported by automatic quality checks in addition to manual reviews.
