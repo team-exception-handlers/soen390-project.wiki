@@ -688,7 +688,7 @@ The report for our preliminary usability testing can be found here: [https://app
 
 ##### Full Testing (Sprint 5)
 
-The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro](https://app.maze.co/report/Navigation-test-1/2rwn67mn0vwtkb/intro)
+The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro](https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro)
 
 Task: Toggle to the Loyola campus (average completion: 6.49s)
 
