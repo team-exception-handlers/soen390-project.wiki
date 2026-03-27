@@ -690,6 +690,10 @@ The report for our preliminary usability testing can be found here: [https://app
 
 The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro](https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro)
 
+Here is the task by task breakdown:
+
+<img width="826" height="496" alt="Average clicks and time" src="https://github.com/user-attachments/assets/a6fdc251-1e1c-49fb-903d-865486f46cd1" />
+
 Task: Toggle to the Loyola campus (average completion: 6.49s)
 
 ![maze_screenshot_interaction](https://github.com/user-attachments/assets/01924ecc-9c5f-4b01-8575-467dcee90d4f)
