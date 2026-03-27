@@ -690,9 +690,11 @@ The report for our preliminary usability testing can be found here: [https://app
 
 The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro](https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro)
 
-Here is the task by task breakdown:
+<img width="878" height="496" alt="Average clicks" src="https://github.com/user-attachments/assets/1d1ae406-ced4-4339-b874-9f3a9b6488ac" />
+<img width="878" height="496" alt="Average time" src="https://github.com/user-attachments/assets/fc9a7b3b-516c-49ef-8450-a190ac2c3055" />
 
-<img width="826" height="496" alt="Average clicks and time" src="https://github.com/user-attachments/assets/a6fdc251-1e1c-49fb-903d-865486f46cd1" />
+
+Here is the task by task breakdown:
 
 Task: Toggle to the Loyola campus (average completion: 6.49s)
 
@@ -722,9 +724,17 @@ Task: Begin a navigation from the H building (on SGW campus) to the RA building 
 
 #### 6.5.5 - Analysis and actions
 
+| Task                         | Analysis                                                                                                                                    |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| Toggle to the Loyola campus  | All testers were able to complete this task in one click so it has good usability.                                                          |
+| Add your google calendar     | Testers discovered a bug which prevented users from properly completing this task.                                                          |
+| Search for LB building       | Very high clicks and high time: poor usability. Testers didn't know when they were inside the typing area as they could not see the cursor. |
+| Navigation from H110 to H260 | Moderate clicks and high time. Several different fields to fill out took the testers comparatively a lot of time.                           |
+| Navigation from H to RA      | Testers struggled as buildings from the other campus did not show up when searching for them.                                               |
+
 An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: https://github.com/team-exception-handlers/soen390-project/issues/408
 
-Through analysis of the usability results, the following ui improvements were discovered.
+Through our analysis of the usability results, the following ui improvements were defined and implemented:
 | UI improvement                                                                                                  | Implemented in PR |
 |-----------------------------------------------------------------------------------------------------------------|-------------------|
 | Make the search bar cursor visible when the user has the search bar selected                                    |                   |
