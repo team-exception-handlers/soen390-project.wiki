@@ -756,7 +756,7 @@ Through our analysis of the usability results, the following ui improvements wer
 | UI improvement                                                                                                  | Implemented in PR |
 |-----------------------------------------------------------------------------------------------------------------|-------------------|
 | Make the search bar cursor visible when the user has the search bar selected                                    |                   |
-| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola) |                   |
+| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola) | [https://github.com/team-exception-handlers/soen390-project/pull/416](https://github.com/team-exception-handlers/soen390-project/pull/416) |
 | Ensure that the campus toggle is not covered by the android bezel                                               |                   |
 | Make the walking instructions pop up lower so that the other options are visible                                |                   |
 | Move the location reminder slightly further up the screen so that it does not clip with the android back button |                   |
