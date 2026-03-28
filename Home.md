@@ -84,8 +84,21 @@ Overall, the sprint was successful and delivered the main schedule-based navigat
 <img width="652" height="492" alt="Sprint 4" src="https://github.com/user-attachments/assets/dbb877ed-f319-41a9-aa6e-7f534d12f488" />
 
 ### Sprint 5 Summary
+This sprint was mainly focused on implementing features that enhance indoor navigation within the app. Our goal was to display the shortest path directions to a destination, support accessible routing for students with disabilities, highlight key indoor points of interest such as washrooms, water fountains, stairs, elevators, and floors, and enable directions between rooms across different floors.
 
+All features were developed through pull requests with peer reviews and team feedback. We also wrote unit tests for the newly implemented features and added automated end-to-end tests, both documented on the wiki. We addressed technical debt and security warnings flagged by SonarQube to maintain code quality, and conducted full-scale usability testing by recording user sessions and analyzing the data to find opportunities to improve the UI experience.
 
+During the sprint, we faced a few challenges. Coordinating the actual classroom coordinates for the points of interest feature required additional follow-up, and the cross-floor directions feature had some flaws in implementation for the escalators between floors. 
+
+Overall, the sprint was successful and delivered the core indoor navigation functionality. Users can now receive shortest path directions, follow accessible routes, view points of interest on each floor, and navigate between rooms on different floors. We also planned Sprint 6 by adding remaining user stories from the backlog and conducted our Sprint 5 Retrospective, including acceptance testing with our product owner. This brings the app significantly closer to providing a complete and accessible campus navigation experience.
+
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| US-4.2   | 9           | DONE   |
+| US-4.3   | 8           | DONE   |
+| US-4.4   | 8           | DONE   |
+| US-4.5   | 9           | DONE   |
+| **Total**| **34**      | **34** |
 
 <img width="630" height="488" alt="Sprint 5" src="https://github.com/user-attachments/assets/b4f382a9-b9c5-4c45-b5fa-46bb511a4b0b" />
 
