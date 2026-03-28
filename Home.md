@@ -710,6 +710,8 @@ The same data from the above 2 charts in a scatterplot to show the relationship:
 
 <img width="895" height="551" alt="clicks vs time" src="https://github.com/user-attachments/assets/9f403104-a1d7-477c-8ca7-0c1f1443915f" />
 
+###### Task Heatmaps
+
 Task: Toggle to the Loyola campus (average completion: 6.49s)
 
 ![maze_screenshot_interaction](https://github.com/user-attachments/assets/01924ecc-9c5f-4b01-8575-467dcee90d4f)
