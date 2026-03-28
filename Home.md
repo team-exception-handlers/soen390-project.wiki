@@ -703,8 +703,8 @@ The report for our preliminary usability testing can be found here: [https://app
 
 The report for our full usability testing can be found here: [https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro](https://app.maze.co/report/Navigation-test-1/4c17mn4wzt0c/intro)
 
-<img width="878" height="496" alt="Average clicks" src="https://github.com/user-attachments/assets/1d1ae406-ced4-4339-b874-9f3a9b6488ac" />
-<img width="878" height="496" alt="Average time" src="https://github.com/user-attachments/assets/fc9a7b3b-516c-49ef-8450-a190ac2c3055" />
+<img width="585" height="331" alt="Average clicks" src="https://github.com/user-attachments/assets/1d1ae406-ced4-4339-b874-9f3a9b6488ac" />
+<img width="585" height="331" alt="Average time" src="https://github.com/user-attachments/assets/fc9a7b3b-516c-49ef-8450-a190ac2c3055" />
 
 
 Here is the task by task breakdown:
@@ -741,9 +741,9 @@ Task: Begin a navigation from the H building (on SGW campus) to the RA building 
 |------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 | Toggle to the Loyola campus  | All testers were able to complete this task in one click so it has good usability.                                                          |
 | Add your google calendar     | Testers discovered a bug which prevented users from properly completing this task.                                                          |
-| Search for LB building       | Very high clicks and high time: poor usability. Testers didn't know when they were inside the typing area as they could not see the cursor. |
-| Navigation from H110 to H260 | Moderate clicks and high time. Several different fields to fill out took the testers comparatively a lot of time.                           |
-| Navigation from H to RA      | Testers struggled as buildings from the other campus did not show up when searching for them.                                               |
+| Search for LB building       | Very high clicks and high time: poor usability. Also, this is the only task where testers had more than 1 click per second (at 1.156 clicks per second). Testers didn't know when they were inside the typing area as they could not see the cursor and as a result, often spammed clicked inside the typing area. |
+| Navigation from H110 to H260 | Moderate clicks and high time. Several different fields to fill out took the testers a comparatively large amount of time to select and fill out.                           |
+| Navigation from H to RA using shuttle     | Reasonable time and clicks given the task complexity. We had initially assumed that this would be the most difficult task as it specified a buildings across both campuses and a navigation method. However, testers only struggled with the ui issue that buildings from the other campus did not show up when searching for them. (e.g. to search for Loyolo buildings, users had to be toggled to the Loyola campus.                                              |
 
 An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: https://github.com/team-exception-handlers/soen390-project/issues/408
 
