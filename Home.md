@@ -706,8 +706,9 @@ The report for our full usability testing can be found here: [https://app.maze.c
 <img width="585" height="331" alt="Average clicks" src="https://github.com/user-attachments/assets/1d1ae406-ced4-4339-b874-9f3a9b6488ac" />
 <img width="585" height="331" alt="Average time" src="https://github.com/user-attachments/assets/fc9a7b3b-516c-49ef-8450-a190ac2c3055" />
 
+The same data from the above 2 charts in a scatterplot to show the relationship:
 
-Here is the task by task breakdown:
+<img width="895" height="551" alt="clicks vs time" src="https://github.com/user-attachments/assets/9f403104-a1d7-477c-8ca7-0c1f1443915f" />
 
 Task: Toggle to the Loyola campus (average completion: 6.49s)
 
@@ -736,6 +737,8 @@ Task: Begin a navigation from the H building (on SGW campus) to the RA building 
 
 
 #### 6.5.5 - Analysis and actions
+
+Here is the task by task analysis:
 
 | Task                         | Analysis                                                                                                                                    |
 |------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
