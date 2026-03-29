@@ -643,6 +643,30 @@ Links to: [AT-3.3](https://github.com/team-exception-handlers/soen390-project/is
 
 Links to: [AT-3.4](https://github.com/team-exception-handlers/soen390-project/issues/167)
 
+### [US-4.1: Locate rooms (start or destination points) in the Indoor maps for a specific floor](https://github.com/team-exception-handlers/soen390-project/issues/21)
+
+Links to: [AT-4.1](https://github.com/team-exception-handlers/soen390-project/issues/168)
+
+<img width="514" height="417" alt="Image" src="https://github.com/user-attachments/assets/bfecc81e-5358-40ba-bc69-6cd3ad591144" /> ![Image](https://github.com/user-attachments/assets/065cd885-80db-4667-9f7a-1900318a97b3)
+
+### [US-4.2: Show shortest path directions](https://github.com/team-exception-handlers/soen390-project/issues/22)
+
+Links to: [AT-4.2](https://github.com/team-exception-handlers/soen390-project/issues/169)
+
+<img width="538" height="425" alt="Image" src="https://github.com/user-attachments/assets/1383be27-8fc7-4c8c-9ec1-bcb6f7a6e586" /> ![Image](https://github.com/user-attachments/assets/a309405c-c3a1-4302-be4a-0182755a5015)
+
+### [US-4.3: Show directions for students with disabilities](https://github.com/team-exception-handlers/soen390-project/issues/23)
+
+Links to: [AT-4.3](https://github.com/team-exception-handlers/soen390-project/issues/170)
+
+<img width="603" height="539" alt="Image" src="https://github.com/user-attachments/assets/9546ce62-062f-4245-b24a-919efc010e95" /> ![Image](https://github.com/user-attachments/assets/e154f982-ee36-4b00-b82b-c86f31857138)
+
+### [US-4.5: Be able to show directions between rooms in different floors](https://github.com/team-exception-handlers/soen390-project/issues/25)
+
+Links to: [AT-4.5](https://github.com/team-exception-handlers/soen390-project/issues/172)
+
+<img width="530" height="439" alt="Image" src="https://github.com/user-attachments/assets/3ab57ea6-f46e-463e-b7d0-b6fa929d3cef" /> ![Image](https://github.com/user-attachments/assets/a1fee034-d5f2-45b4-9c83-936730f4de59)
+
 
 ### 6.5 - Usability Testing
 
