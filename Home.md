@@ -778,12 +778,12 @@ An obvious bug was that the google calendar interaction did not function in the 
 
 Through our analysis of the usability results, the following ui improvements were defined and implemented:
 | UI improvement                                                                                                                         | Screenshot from usability test | Implemented in PR |
-|-----------------------------------------------------------------------------------------------------------------------------------|------------------------------------|-------------------|
+|------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-----------------|
 | Make the search bar cursor visible when the user has the search bar selected                                                           | <img width="157" height="63" alt="image" src="https://github.com/user-attachments/assets/4bf2a6f1-0eec-48fc-ada7-0e731d47c0ab" /> |                   |
 | Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola)                        | <img width="289" height="157" alt="image" src="https://github.com/user-attachments/assets/2ec8861d-2e56-4959-99e9-67f215cbfa5e" /> | [https://github.com/team-exception-handlers/soen390-project/pull/416](https://github.com/team-exception-handlers/soen390-project/pull/416) |
-| Ensure that the campus toggle is not covered by the android bezel                                                                      |                                |                   |
-| Make the walking instructions pop up lower so that the other options are visible                                                       |                                |                   |
-| Move the location reminder slightly further up the screen so that it does not clip with the android back button                        |                                |                   |
+| Ensure that the campus toggle is not covered by the android bezel                                                                      | <img width="190" height="48" alt="image" src="https://github.com/user-attachments/assets/18a5c542-44ae-48e0-9983-fee7e17c1079" /> |                   |
+| Make the walking instructions pop up lower so that the other options are visible                                                       | <img width="181" height="63" alt="image" src="https://github.com/user-attachments/assets/30bbbc5d-6508-4deb-b3c7-35740725a1ec" /> |                   |
+| Move the location reminder slightly further up the screen so that it does not clip with the android back button                        | <img width="126" height="22" alt="image" src="https://github.com/user-attachments/assets/bff21928-c760-4db4-bb4f-ede986d2d28d" /> |                   |
 | Alter the minimum size of the 'Room #' buttons and their corresponding navigation buttons so that they do not overlap with each other. | <img width="240" height="86" alt="image" src="https://github.com/user-attachments/assets/a9546c06-476a-45d7-8d8c-cc5a84dd89a1" /> |                   |
 
 ## **7. Defect Tracking Report**
