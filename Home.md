@@ -784,8 +784,7 @@ Through our analysis of the usability results, the following ui improvements wer
 | Ensure that the campus toggle is not covered by the android bezel                                                                      |                                |                   |
 | Make the walking instructions pop up lower so that the other options are visible                                                       |                                |                   |
 | Move the location reminder slightly further up the screen so that it does not clip with the android back button                        |                                |                   |
-| Alter the minimum size of the 'Room #' buttons and their corresponding navigation buttons so that they do not overlap with each other. | 
-<img width="480" height="172" alt="image" src="https://github.com/user-attachments/assets/a9546c06-476a-45d7-8d8c-cc5a84dd89a1" /> |                   |
+| Alter the minimum size of the 'Room #' buttons and their corresponding navigation buttons so that they do not overlap with each other. | <img width="240" height="86" alt="image" src="https://github.com/user-attachments/assets/a9546c06-476a-45d7-8d8c-cc5a84dd89a1" /> |                   |
 
 ## **7. Defect Tracking Report**
 **Release 1**\
