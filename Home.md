@@ -768,22 +768,24 @@ Here is the task by task analysis:
 
 | Task                         | Analysis                                                                                                                                    |
 |------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Toggle to the Loyola campus  | All testers were able to complete this task in one click so it has good usability.                                                          |
+| Toggle to the Loyola campus  | All testers were able to complete this task in one click (100% first click accuracy) so it has good usability.                                                          |
 | Add your google calendar     | Testers discovered a bug which prevented users from properly completing this task. However, this task did show us that testers could easily figure out where the calendar page was found (all testers accurately clicked to the calendar page in one click).                                           |
 | Search for LB building       | Very high clicks and high time: poor usability. As shown in the 'Clicks vs time to complete task' graph, this task is a significant outlier compared to the other tasks. This is the only task where testers had more than 1 click per second (at 1.156 clicks per second). This task took testers far more clicks and time to complete than we had presumed. Testers didn't know when they were clicked into the typing area as they could not see the cursor and as a result, often spam-clicked inside the typing area. |
 | Navigation from H110 to H260 | Moderate clicks and high time. Several different fields to fill out took the testers a comparatively large amount of time to select and fill out.                           |
-| Navigation from H to RA using shuttle     | Reasonable time and clicks given the task complexity. We had initially assumed that this would be the most difficult task as it specified buildings across both campuses and a specific navigation method to use (shuttle). However, testers only struggled with the ui issue that buildings from the other campus did not show up when searching for them (e.g. to search for Loyola buildings, users had to be toggled to the Loyola campus.                                              |
+| Navigation from H to RA using shuttle     | Reasonable time and clicks given the task complexity. We had initially assumed that this would be the most difficult task as it specified buildings across both campuses and a specific navigation method to use (shuttle). However, testers only struggled with the ui issue that buildings from the other campus did not show up when searching for them (e.g. to search for Loyola buildings, users had to be toggled to the Loyola campus).                                              |
 
 An obvious bug was that the google calendar interaction did not function in the web url app. This was fixed in the following bug report: https://github.com/team-exception-handlers/soen390-project/issues/408
 
 Through our analysis of the usability results, the following ui improvements were defined and implemented:
-| UI improvement                                                                                                  | Implemented in PR |
-|-----------------------------------------------------------------------------------------------------------------|-------------------|
-| Make the search bar cursor visible when the user has the search bar selected                                    |                   |
-| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola) | [https://github.com/team-exception-handlers/soen390-project/pull/416](https://github.com/team-exception-handlers/soen390-project/pull/416) |
-| Ensure that the campus toggle is not covered by the android bezel                                               |                   |
-| Make the walking instructions pop up lower so that the other options are visible                                |                   |
-| Move the location reminder slightly further up the screen so that it does not clip with the android back button |                   |
+| UI improvement                                                                                                                         | Screenshot from usability test | Implemented in PR |
+|----------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-------------------|
+| Make the search bar cursor visible when the user has the search bar selected                                                           |                                |                   |
+| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola)                        |                                | [https://github.com/team-exception-handlers/soen390-project/pull/416](https://github.com/team-exception-handlers/soen390-project/pull/416) |
+| Ensure that the campus toggle is not covered by the android bezel                                                                      |                                |                   |
+| Make the walking instructions pop up lower so that the other options are visible                                                       |                                |                   |
+| Move the location reminder slightly further up the screen so that it does not clip with the android back button                        |                                |                   |
+| Alter the minimum size of the 'Room #' buttons and their corresponding navigation buttons so that they do not overlap with each other. | 
+<img width="480" height="172" alt="image" src="https://github.com/user-attachments/assets/a9546c06-476a-45d7-8d8c-cc5a84dd89a1" /> |                   |
 
 ## **7. Defect Tracking Report**
 **Release 1**\
