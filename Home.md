@@ -778,9 +778,9 @@ An obvious bug was that the google calendar interaction did not function in the 
 
 Through our analysis of the usability results, the following ui improvements were defined and implemented:
 | UI improvement                                                                                                                         | Screenshot from usability test | Implemented in PR |
-|----------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-------------------|
-| Make the search bar cursor visible when the user has the search bar selected                                                           |                                |                   |
-| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola)                        |                                | [https://github.com/team-exception-handlers/soen390-project/pull/416](https://github.com/team-exception-handlers/soen390-project/pull/416) |
+|-----------------------------------------------------------------------------------------------------------------------------------|------------------------------------|-------------------|
+| Make the search bar cursor visible when the user has the search bar selected                                                           | <img width="157" height="63" alt="image" src="https://github.com/user-attachments/assets/4bf2a6f1-0eec-48fc-ada7-0e731d47c0ab" /> |                   |
+| Make buildings that are on the other campus searchable (e.g. SGW buildings show up even when toggled to Loyola)                        | <img width="289" height="157" alt="image" src="https://github.com/user-attachments/assets/2ec8861d-2e56-4959-99e9-67f215cbfa5e" /> | [https://github.com/team-exception-handlers/soen390-project/pull/416](https://github.com/team-exception-handlers/soen390-project/pull/416) |
 | Ensure that the campus toggle is not covered by the android bezel                                                                      |                                |                   |
 | Make the walking instructions pop up lower so that the other options are visible                                                       |                                |                   |
 | Move the location reminder slightly further up the screen so that it does not clip with the android back button                        |                                |                   |
