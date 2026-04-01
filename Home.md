@@ -680,7 +680,6 @@ For usability testing, our team looked to create online tests that would allow o
 |------------------------------------------|----------------------------------------------------------------------------|
 | Task completion rate                     | Measures whether users successfully completed the assigned task            |
 | Time taken to complete test              | Tracks how long participants needed to finish the task                     |
-| Path taken                               | Describes how the user navigated (e.g., map click vs. search)              |
 | Satisfaction with the user interface     | Captures user satisfaction with the interface                              |
 | Open-ended comment collection            | Gathers qualitative feedback and user comments                             |
 | Number of interactions                   | Tracks number of clicks/taps                                               |
