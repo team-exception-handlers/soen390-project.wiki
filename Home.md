@@ -645,6 +645,10 @@ Links to: [AT-3.3](https://github.com/team-exception-handlers/soen390-project/is
 
 Links to: [AT-3.4](https://github.com/team-exception-handlers/soen390-project/issues/167)
 
+<img width="836" height="616" alt="Image" src="https://github.com/user-attachments/assets/0b12ebc6-d6a4-4658-819c-8632162ed06f" />
+
+https://github.com/user-attachments/assets/8a5f8c38-15c5-461d-a696-d66a6bbcc90c
+
 ### [US-4.1: Locate rooms (start or destination points) in the Indoor maps for a specific floor](https://github.com/team-exception-handlers/soen390-project/issues/21)
 
 Links to: [AT-4.1](https://github.com/team-exception-handlers/soen390-project/issues/168)
@@ -662,6 +666,16 @@ Links to: [AT-4.2](https://github.com/team-exception-handlers/soen390-project/is
 Links to: [AT-4.3](https://github.com/team-exception-handlers/soen390-project/issues/170)
 
 <img width="603" height="539" alt="Image" src="https://github.com/user-attachments/assets/9546ce62-062f-4245-b24a-919efc010e95" /> ![Image](https://github.com/user-attachments/assets/e154f982-ee36-4b00-b82b-c86f31857138)
+
+### [US-4.4: Manage Indoor Points of Interest and Navigation](https://github.com/team-exception-handlers/soen390-project/issues/24)
+
+Links to: [AT-4.4](https://github.com/team-exception-handlers/soen390-project/issues/171)
+
+<img width="602" height="764" alt="Image" src="https://github.com/user-attachments/assets/d503572e-a2ab-4af3-9984-2d1af1e211cf" />
+
+<img width="596" height="617" alt="Image" src="https://github.com/user-attachments/assets/c4c2626a-ba31-484b-b3f1-7857c1ce9801" />
+
+https://github.com/user-attachments/assets/9aca3e1d-b981-453b-af24-664c0d0d193d
 
 ### [US-4.5: Be able to show directions between rooms in different floors](https://github.com/team-exception-handlers/soen390-project/issues/25)
 
