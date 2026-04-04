@@ -683,6 +683,33 @@ Links to: [AT-4.5](https://github.com/team-exception-handlers/soen390-project/is
 
 <img width="530" height="439" alt="Image" src="https://github.com/user-attachments/assets/3ab57ea6-f46e-463e-b7d0-b6fa929d3cef" /> ![Image](https://github.com/user-attachments/assets/a1fee034-d5f2-45b4-9c83-936730f4de59)
 
+### [US-4.6: Support Cross-Campus and Cross-Building Navigation](https://github.com/team-exception-handlers/soen390-project/issues/26)
+
+Links to: [AT-4.6](https://github.com/team-exception-handlers/soen390-project/issues/173)
+
+<img width="845" height="822" alt="Image" src="https://github.com/user-attachments/assets/8acc53d1-f9af-46da-bde8-1ccb4b0b93ef" />
+
+<img width="830" height="444" alt="Image" src="https://github.com/user-attachments/assets/854f3400-124d-4381-965a-5c0b06a5dc65" />
+
+https://github.com/user-attachments/assets/8d0af50d-a088-49e8-a53d-e592d7779ab
+
+### [US-5.1: Filter, Sort, and Display Points of Interest Search Results](https://github.com/team-exception-handlers/soen390-project/issues/27)
+
+Links to: [AT-5.1](https://github.com/team-exception-handlers/soen390-project/issues/174)
+
+<img width="873" height="595" alt="Image" src="https://github.com/user-attachments/assets/21239b38-60b7-4555-a20b-3870e0cac88b" />
+
+https://github.com/user-attachments/assets/8dbd8c90-fecf-408f-aa24-3e39c7265b15
+
+### [US-5.2: Generate Outdoor Routes to Points of Interest](https://github.com/team-exception-handlers/soen390-project/issues/28)
+
+Links to: [AT-5.2](https://github.com/team-exception-handlers/soen390-project/issues/175)
+
+<img width="807" height="802" alt="Image" src="https://github.com/user-attachments/assets/e6cbf92e-ff86-4836-a9b9-5b7845181d61" />
+
+<img width="802" height="132" alt="Image" src="https://github.com/user-attachments/assets/ccd118a8-a696-44ff-8274-731b2a8f603e" />
+
+https://github.com/user-attachments/assets/e0b5e7a0-267f-4f25-8bb1-f48b4057032b
 
 ### 6.5 - Usability Testing
 
