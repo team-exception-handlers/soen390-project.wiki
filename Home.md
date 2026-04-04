@@ -691,7 +691,7 @@ Links to: [AT-4.6](https://github.com/team-exception-handlers/soen390-project/is
 
 <img width="830" height="444" alt="Image" src="https://github.com/user-attachments/assets/854f3400-124d-4381-965a-5c0b06a5dc65" />
 
-https://github.com/user-attachments/assets/8d0af50d-a088-49e8-a53d-e592d7779ab
+https://github.com/user-attachments/assets/8d0af50d-a088-49e8-a53d-e592d7779ab3
 
 ### [US-5.1: Filter, Sort, and Display Points of Interest Search Results](https://github.com/team-exception-handlers/soen390-project/issues/27)
 
