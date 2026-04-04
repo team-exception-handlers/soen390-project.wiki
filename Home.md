@@ -102,6 +102,11 @@ Overall, the sprint was successful and delivered the core indoor navigation func
 
 <img width="630" height="488" alt="Sprint 5" src="https://github.com/user-attachments/assets/b4f382a9-b9c5-4c45-b5fa-46bb511a4b0b" />
 
+### Sprint 5 Summary
+
+
+<img width="642" height="485" alt="Sprint 6" src="https://github.com/user-attachments/assets/cbbb31c6-5466-4fd6-809f-2db60f9f2778" />
+
 ## **4. Architecture**
 ### 4.1 - Overview of the Architecture
 The application is being developed with microservices as the target architecture, as it provides strong flexibility when planning for sprint backlogs. Each planned feature (calendar imports, indoor routes, campus to campus travel, and bonus functionalities) can be developed and deployed independently. As of Sprint 2, the implementation focuses on a static campus map, which serves as a base component for integrating these additional services in upcoming sprints.
