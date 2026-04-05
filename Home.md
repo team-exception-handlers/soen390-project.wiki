@@ -919,6 +919,13 @@ Through our analysis of the usability results, the following ui improvements wer
 | Move the location reminder so that it does not clip with the android back button, or render above the search results and directions | <img width="126" height="22" alt="image" src="https://github.com/user-attachments/assets/bff21928-c760-4db4-bb4f-ede986d2d28d" /> | [https://github.com/team-exception-handlers/soen390-project/pull/417](https://github.com/team-exception-handlers/soen390-project/pull/417) |
 | Alter the minimum size of the 'Room #' buttons and their corresponding navigation buttons so that they do not overlap with each other. | <img width="240" height="86" alt="image" src="https://github.com/user-attachments/assets/a9546c06-476a-45d7-8d8c-cc5a84dd89a1" /> | [https://github.com/team-exception-handlers/soen390-project/pull/417](https://github.com/team-exception-handlers/soen390-project/pull/417) |
 
+#### Post Usability Fixes Testing
+
+Here's the report for our usability testing done after we made our ui usability fixes: [https://app.maze.co/report/Post-usability-fixes/3j6q1il7mnkqa7hs/intro](https://app.maze.co/report/Post-usability-fixes/3j6q1il7mnkqa7hs/intro)
+
+And the updated graph to show the improved time and clicks:
+<img width="1790" height="1101" alt="clicks vs time" src="https://github.com/user-attachments/assets/dd749540-bdb7-496d-a075-e5c16b7fb25b" />
+
 ## **7. Defect Tracking Report**
 **Release 1**\
 Bug 1: https://github.com/team-exception-handlers/soen390-project/issues/333
