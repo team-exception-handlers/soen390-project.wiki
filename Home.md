@@ -716,6 +716,49 @@ Links to: [AT-5.2](https://github.com/team-exception-handlers/soen390-project/is
 
 https://github.com/user-attachments/assets/e0b5e7a0-267f-4f25-8bb1-f48b4057032b
 
+
+## E2E Testing – Maestro on iOS Simulator
+
+**Workflow file:** `.github/workflows/e2e-ios-maestro.yml`  
+**How to trigger:** manually via `workflow_dispatch` on GitHub Actions, or called from another workflow  
+**Runs on:** `macos-latest`, times out after 75 minutes
+
+---
+
+### What gets tested
+
+All the flows are defined in `.maestro/flows/ci/_suite.yml`. Maestro runs them one after another in the same session on a live iOS Simulator. Here's what's covered:
+
+- `us1.1` – Viewing the campus maps
+- `us1.5a` – Building info pop-up
+- `us1.5b` – Toggling between campuses from the pop-up
+- `us2.1` – Selecting a start and destination building
+- `us2.4` – Getting directions between SGW and Loyola
+- `us2.5a` – Walking directions on the same campus
+- `us2.5b` – Different transport modes across campuses
+- `us2.6` – Concordia shuttle
+- `us3.1` – Calendar integration
+- `us4.1` – Finding a room on a specific floor
+- `us4.2` – Indoor shortest path directions
+- `us4.3` – Accessible indoor directions
+- `us4.5` – Directions between floors
+
+---
+
+### How the pipeline works
+
+**1. Build the app**
+
+We build a Release `.app` for the iOS Simulator using `xcodebuild`. If the `ios/` folder isn't cached, `expo prebuild` runs first to generate the native project. We also set `EXPO_PUBLIC_ENABLE_E2E_HOOKS=1` so the app knows it's running in a test environment.
+
+To keep build times within a reasonable time frame, there are three levels of caching:
+
+- **`ios/` native project** — invalidated when `app.json`, `package.json`, or `package-lock.json` changes
+- **`ios/Pods`** — invalidated when `Podfile` or `Podfile.lock` changes
+- **Xcode DerivedData** — invalidated when Xcode project files or any JS source file changes
+
+We include a hash of the JS source in the DerivedData cache key so that changes to app code always trigger a fresh Metro bundle, even if the native side didn't change.
+
 ### 6.5 - Usability Testing
 
 For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. To achieve this our app is deployed using vercel and integrated into our usability tests.
