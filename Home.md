@@ -762,6 +762,16 @@ Our testers are majority students at Concordia. Those that are not Concordia stu
 
 #### 6.5.4 - Test results
 
+##### Tasks
+
+| Number | Task                                                                                                           |
+|--------|----------------------------------------------------------------------------------------------------------------|
+| 1      | Toggle to the Loyola campus                                                                                    |
+| 2      | Add your google calendar                                                                                       |
+| 3      | Search for the LB building                                                                                     |
+| 4      | Begin a navigation from H110 to H260 (H building is on SGW campus)                                             |
+| 5      | Begin a navigation from the H building (on SGW campus) to the RA building (on Loyola campus) using the shuttle |
+
 ##### Preliminary Testing (Sprint 4)
 
 The dates that our preliminary users completed their tests (Also shown is the device and length it took each tester to complete the given task):
