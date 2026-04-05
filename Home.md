@@ -717,7 +717,7 @@ Links to: [AT-5.2](https://github.com/team-exception-handlers/soen390-project/is
 https://github.com/user-attachments/assets/e0b5e7a0-267f-4f25-8bb1-f48b4057032b
 
 
-## E2E Testing – Maestro on iOS Simulator
+## E2E Testing - Maestro on iOS Simulator
 
 **Workflow file:** `.github/workflows/e2e-ios-maestro.yml`  
 **How to trigger:** manually via `workflow_dispatch` on GitHub Actions, or called from another workflow  
