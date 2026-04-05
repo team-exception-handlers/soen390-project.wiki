@@ -924,7 +924,7 @@ Through our analysis of the usability results, the following ui improvements wer
 Here's the report for our usability testing done after we made our ui usability fixes: [https://app.maze.co/report/Post-usability-fixes/3j6q1il7mnkqa7hs/intro](https://app.maze.co/report/Post-usability-fixes/3j6q1il7mnkqa7hs/intro)
 
 And the updated graph to show the improved time and clicks:
-<img width="1790" height="1101" alt="clicks vs time" src="https://github.com/user-attachments/assets/dd749540-bdb7-496d-a075-e5c16b7fb25b" />
+<img width="895" height="550" alt="clicks vs time" src="https://github.com/user-attachments/assets/dd749540-bdb7-496d-a075-e5c16b7fb25b" />
 
 ## **7. Defect Tracking Report**
 **Release 1**\
