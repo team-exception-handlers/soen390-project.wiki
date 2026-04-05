@@ -759,6 +759,39 @@ To keep build times within a reasonable time frame, there are three levels of ca
 
 We include a hash of the JS source in the DerivedData cache key so that changes to app code always trigger a fresh Metro bundle, even if the native side didn't change.
 
+**2. Getting the simulator ready**
+
+We boot the simulator after the build is done. The runner only has 14 GB of RAM and running the simulator during the build caused it to silently fail. The workflow picks the best device that's available: first tries iPhone 17 Pro, then iPhone 17, then the next iPhone and waits for it to actually be ready:
+
+1. Device shows `Booted`
+2. SpringBoard is running (signal that the UI is up)
+3. `installd` is running
+
+We also take a screenshot as a health check. If that fails, we reboot the simulator once and try again. On macOS 15 / Xcode 16 we also have to explicitly open `Simulator.app` or Maestro's XCTest driver never finishes connecting.
+
+**3. Running the flows**
+Maestro runs the test suite and outputs a JUnit XML report. 
+
+**4. Retry on flaky runner failures**
+If a test fails, we look through the logs to see if it was the runner messing up instead of our code. Some common signs are:
+
+- `iOS driver not ready in time`  
+- `App crashed or stopped while executing flow`  
+- `Unable to lookup in current state: Shutting Down`  
+
+If we spot any of these, we just restart the simulator and run the whole test suite one more time. The macOS GitHub runners can be somewhat unreliable, so this helps avoid a bunch of false failures.
+
+### Required secret
+
+| Secret | Use |
+|---|---|
+| `EXPO_PUBLIC_GOOGLE_CLIENT_ID` | Google Sign-In / Calendar auth during the tests |
+
+---
+
+### Note 
+E2E workflows in the CI pipeline have currently been disabled so it doesn't run automatically
+
 ### 6.5 - Usability Testing
 
 For usability testing, our team looked to create online tests that would allow outside testers to share their feedback through specific tasks and real usage of our application. To achieve this our app is deployed using vercel and integrated into our usability tests.
