@@ -1059,9 +1059,9 @@ The group used an organized code review process that combined automated quality 
 | **Extract Hook** | [Commit](https://github.com/team-exception-handlers/soen390-project/pull/415/commits/92b2dddd428a1cbe026898c80a22b5e457007a51) | Route state and user location synchronization were extracted into `useMapRouteState` and `useUserCampusLocation`. This separates stateful logic from UI code, making the feature easier to maintain, reuse, and test. |
 
 ## **10. Quality Measurements**
-| <img width="252" height="540" alt="image" src="https://github.com/user-attachments/assets/0fb064e4-1643-4f63-bf06-8b5dd035aae1" /> | <img width="250" height="594" alt="image" src="https://github.com/user-attachments/assets/20f56c51-7ae3-4c20-bcea-7ec57e3f211f" /> | <img width="253" height="174" alt="image" src="https://github.com/user-attachments/assets/37ceb9e0-273a-475b-ba64-a5d85ac5f32c" /> |
+| <img width="245" height="536" alt="image" src="https://github.com/user-attachments/assets/456c3bbe-92b4-44b5-9f8b-b6bd86972f1a" /> | <img width="248" height="592" alt="image" src="https://github.com/user-attachments/assets/c87979d7-338f-48af-bdec-1c0cdb523fb4" /> | <img width="250" height="168" alt="image" src="https://github.com/user-attachments/assets/564454d5-9c29-4504-b79e-6d3be0d3f1d7" /> |
 |---|---|---|
-| <img width="256" height="700" alt="image" src="https://github.com/user-attachments/assets/af4dd985-72be-46cf-8234-6255d5936c28" /> | <img width="246" height="542" alt="image" src="https://github.com/user-attachments/assets/91acb23a-dd67-4c3b-b25c-5b88f0bccaad" /> | <img width="250" height="381" alt="image" src="https://github.com/user-attachments/assets/fb6a8ffe-d557-4633-98d8-600d26758333" /> |
+| <img width="249" height="698" alt="image" src="https://github.com/user-attachments/assets/07c386af-6bc1-40f6-af59-31c2f10012e1" /> | <img width="249" height="487" alt="image" src="https://github.com/user-attachments/assets/bde00dbd-e2d2-4bdc-b1a2-143581a9bbb0" /> | <img width="250" height="381" alt="image" src="https://github.com/user-attachments/assets/fb6a8ffe-d557-4633-98d8-600d26758333" /> |
 
 ### Measurement Charts
 
