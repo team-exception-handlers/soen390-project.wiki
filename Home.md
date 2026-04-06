@@ -1067,12 +1067,12 @@ The group used an organized code review process that combined automated quality 
 
 | Description | Chart |
 |---|---|
-| Size | <img width="1306" height="751" alt="image" src="https://github.com/user-attachments/assets/034d72b0-b99b-4155-830b-d191a5295f4d" width = "950"/> |
-| Duplication | <img width="1300" height="747" alt="image" src="https://github.com/user-attachments/assets/b9e6a538-ccaf-4208-933e-0b5d2f405951" width = "950"/> |
-| Complexity | <img width="1300" height="741" alt="image" src="https://github.com/user-attachments/assets/91d8587b-53f5-4651-8058-8efc770f7f88" width = "950"/>|
-| Technical Debt | <img width="1302" height="744" alt="image" src="https://github.com/user-attachments/assets/7c472578-324b-4726-8f92-aec0013b6785" width = "950"/> |
-| Security Vulnerabilities | <img width="1302" height="741" alt="image" src="https://github.com/user-attachments/assets/e14e36d6-72d9-432c-94f3-3afb3e994f1a" width = "950"/> |
-| Code Convention Violations | <img width="1303" height="745" alt="image" src="https://github.com/user-attachments/assets/fb2d672a-5560-4fb5-b5ea-9f23e2f1b234" width = "950"/>|
+| Size | <img width="1306" height="751" alt="image" src="https://github.com/user-attachments/assets/034d72b0-b99b-4155-830b-d191a5295f4d" width = "1000"/> |
+| Duplication | <img width="1300" height="747" alt="image" src="https://github.com/user-attachments/assets/b9e6a538-ccaf-4208-933e-0b5d2f405951" width = "1000"/> |
+| Complexity | <img width="1300" height="741" alt="image" src="https://github.com/user-attachments/assets/91d8587b-53f5-4651-8058-8efc770f7f88" width = "1000"/>|
+| Technical Debt | <img width="1302" height="744" alt="image" src="https://github.com/user-attachments/assets/7c472578-324b-4726-8f92-aec0013b6785" width = "1000"/> |
+| Security Vulnerabilities | <img width="1302" height="741" alt="image" src="https://github.com/user-attachments/assets/e14e36d6-72d9-432c-94f3-3afb3e994f1a" width = "1000"/> |
+| Code Convention Violations | <img width="1303" height="745" alt="image" src="https://github.com/user-attachments/assets/fb2d672a-5560-4fb5-b5ea-9f23e2f1b234" width = "1000"/>|
 
 
 
