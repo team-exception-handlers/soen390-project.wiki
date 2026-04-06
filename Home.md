@@ -556,8 +556,7 @@ For this project, our team selected Jest as the framework to use for unit testin
 
 The following is a screenshot of the code coverage report that is produced every time our tests run:
 
-<img width="696" height="709" alt="Screenshot 2026-03-08 at 11 15 32 PM" src="https://github.com/user-attachments/assets/09c9adbc-e31d-428a-b609-4b0d4d02dc39" />
-
+<img width="472" height="780" alt="Screenshot 2026-04-05 at 8 19 44 PM" src="https://github.com/user-attachments/assets/7e1e8845-fb74-4d68-bc0a-c52e85477763" />
 
 ### 6.3 - Acceptance Testing
 
