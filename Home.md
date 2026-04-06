@@ -103,7 +103,19 @@ Overall, the sprint was successful and delivered the core indoor navigation func
 <img width="630" height="488" alt="Sprint 5" src="https://github.com/user-attachments/assets/b4f382a9-b9c5-4c45-b5fa-46bb511a4b0b" />
 
 ### Sprint 6 Summary
+Sprint 6 was about bringing outdoor navigation and closing any remaining issues before the final release. We focused on generating outdoor routes to points of interest, filtering and sorting POI search results, and supporting cross-campus and cross-building navigation. The big highlight was completing the Outdoor Points of Interest epic which let users find the nearest outdoor POIs within a range and get directions to them.
 
+We kept up our usual workflow of pull requests and peer reviews, created E2E tests for the remaining user stories, and resolved all the SonarQube warnings that were left. We also refactored a chunk of the code into logic components, which was overdue and made things a lot cleaner.
+
+One of the trickier parts was finishing up acceptance testing for indoor features carried over from Sprint 5 while simultaneously pushing forward on outdoor work and managing both at once took some coordination. We also made UI improvements based on feedback from our Sprint 5 usability testing sessions.
+
+By the end of the sprint, users can explore outdoor POIs, get cross-campus directions, and filter search results, thus rounding out the indoor navigation we built in earlier sprints. The app now covers the full campus navigation.
+
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| US-5.1   | 7           | DONE   |
+| US-5.2   | 6           | DONE   |
+| **Total**| **13**      | **13** |
 
 <img width="642" height="485" alt="Sprint 6" src="https://github.com/user-attachments/assets/cbbb31c6-5466-4fd6-809f-2db60f9f2778" />
 
